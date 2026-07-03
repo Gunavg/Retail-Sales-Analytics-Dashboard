@@ -1,0 +1,18 @@
+2026-07-02T07:48:57.317Z INFO Is remote: false
+2026-07-02T07:48:57.348Z INFO Starting Local. Installation path: e:\GUNA\Guna\3rd year\6th sem\Digital\Food Website
+2026-07-02T07:48:57.431Z INFO [MainProvider] Creating new MainProvider instance...
+2026-07-02T07:48:57.512Z INFO [TabsManager] Code view listener set up at initialization
+2026-07-02T07:48:57.566Z INFO Installation path exists: e:\GUNA\Guna\3rd year\6th sem\Digital\Food Website
+2026-07-02T07:48:57.628Z INFO Initializing database with URL: file:e:\GUNA\Guna\3rd year\6th sem\Digital\Food Website\pythagora-core\data\database\pythagora.db
+2026-07-02T07:48:57.694Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-07-02T07:48:57.728Z INFO Database initialized successfully
+2026-07-02T07:48:57.737Z INFO [Migration] Checking for database migration...
+2026-07-02T11:31:54.390Z INFO Is remote: false
+2026-07-02T11:31:54.392Z INFO Starting Local. Installation path: e:\GUNA\Guna\3rd year\6th sem\Digital\Food Website
+2026-07-02T11:31:54.394Z INFO [MainProvider] Creating new MainProvider instance...
+2026-07-02T11:31:54.398Z INFO [TabsManager] Code view listener set up at initialization
+2026-07-02T11:31:54.400Z INFO Installation path exists: e:\GUNA\Guna\3rd year\6th sem\Digital\Food Website
+2026-07-02T11:31:54.403Z INFO Initializing database with URL: file:e:\GUNA\Guna\3rd year\6th sem\Digital\Food Website\pythagora-core\data\database\pythagora.db
+2026-07-02T11:31:54.412Z INFO Database file exists, skipping prisma generate/push for faster startup
+2026-07-02T11:31:54.413Z INFO Database initialized successfully
+2026-07-02T11:31:54.415Z INFO [Migration] Checking for database migration...

@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Customer_ID,Customer_Name,Age,Gender,Customer_Segment,Region,State,City,Product_ID,Category,Subcategory,Product_Name,Brand,Quantity,Unit_Price,Discount_Percent,Cost_Price,Sales,Profit,Payment_Method,Order_Status,Sales_Channel,Year,Month,Quarter,Day
+ORD1002,2025-11-24,C114,Aarav,35,Male,Regular,South,Kerala,Kochi,P1011,Groceries,Beverages,Juice,Tropicana,7,299,0,172.85,2093.0,883.05,Credit Card,Cancelled,Online,2025,November,4,Monday
+ORD1003,2025-10-15,C125,Pooja,44,Male,Regular,West,Maharashtra,Mumbai,P1089,Electronics,Accessories,Headphones,Sony,7,2499,10,1491.01,15743.7,5306.63,Debit Card,Completed,Online,2025,October,4,Wednesday
+ORD1004,2025-07-14,C112,Divya,40,Female,New,East,Assam,Guwahati,P1048,Electronics,Laptop,Laptop,HP,2,1499,25,1102.6,2248.5,43.3,Debit Card,Cancelled,Online,2025,July,3,Monday
+ORD1005,2025-12-27,C108,Diya,60,Male,New,South,Tamil Nadu,Chennai,P1048,Electronics,Laptop,Laptop,HP,5,9999,25,8001.53,37496.25,-2511.4,Credit Card,Completed,Offline,2025,December,4,Saturday
+ORD1006,2025-04-18,C185,Arjun,59,Male,Premium,North,Uttar Pradesh,Lucknow,P1020,Furniture,Chair,Office Chair,Ikea,8,4999,10,4233.44,35992.8,2125.28,Net Banking,Completed,Offline,2025,April,2,Friday
+ORD1007,2025-01-29,C129,Diya,38,Female,Regular,North,Uttar Pradesh,Lucknow,P1027,Clothing,Men,T-Shirt,Puma,8,4999,25,3437.59,29994.0,2493.28,Debit Card,Completed,Online,2025,January,1,Wednesday
+ORD1008,2025-10-15,C168,Arjun,55,Female,New,East,Odisha,Bhubaneswar,P1017,Furniture,Chair,Office Chair,Ikea,8,499,0,403.36,3992.0,765.12,Credit Card,Completed,Offline,2025,October,4,Wednesday
+ORD1009,2025-11-02,C108,Rohan,42,Female,Regular,South,Kerala,Kochi,P1087,Electronics,Laptop,Laptop,HP,5,2499,0,1594.49,12495.0,4522.55,Credit Card,Returned,Online,2025,November,4,Sunday
+ORD1010,2025-05-15,C164,Ananya,50,Male,New,West,Goa,Panaji,P1077,Groceries,Beverages,Juice,Tropicana,4,799,10,622.22,2876.4,387.52,Net Banking,Cancelled,Online,2025,May,2,Thursday
+ORD1011,2025-11-03,C141,Keerthi,19,Male,New,West,Maharashtra,Mumbai,P1030,Electronics,Mobile,Smartphone,Samsung,2,499,25,347.2,748.5,54.1,UPI,Cancelled,Online,2025,November,4,Monday
+ORD1012,2025-03-07,C184,Keerthi,53,Male,Regular,East,West Bengal,Kolkata,P1096,Groceries,Beverages,Juice,Tropicana,4,1499,15,1271.97,5096.6,8.72,Debit Card,Returned,Offline,2025,March,1,Friday
+ORD1013,2025-03-03,C131,Sneha,22,Female,Regular,North,Uttar Pradesh,Lucknow,P1000,Furniture,Chair,Office Chair,Ikea,2,299,5,170.5,568.1,227.1,UPI,Completed,Online,2025,March,1,Monday
+ORD1014,2025-09-21,C130,Arjun,60,Female,Regular,North,Uttar Pradesh,Lucknow,P1073,Home,Kitchen,Mixer Grinder,Prestige,8,999,15,791.46,6793.2,461.52,Credit Card,Completed,Online,2025,September,3,Sunday
+ORD1015,2025-12-04,C155,Divya,45,Female,Regular,South,Kerala,Kochi,P1007,Electronics,Laptop,Laptop,HP,7,2499,0,1560.87,17493.0,6566.91,Credit Card,Cancelled,Offline,2025,December,4,Thursday
+ORD1016,2025-03-13,C154,Ananya,35,Female,Regular,South,Karnataka,Bengaluru,P1012,Groceries,Beverages,Juice,Tropicana,1,299,0,247.55,299.0,51.45,Credit Card,Completed,Offline,2025,March,1,Thursday
+ORD1017,2025-09-06,C161,Vikram,43,Male,Regular,South,Karnataka,Bengaluru,P1100,Furniture,Table,Study Table,Nilkamal,8,1499,15,1137.71,10193.2,1091.52,Net Banking,Returned,Online,2025,September,3,Saturday
+ORD1018,2025-04-08,C137,Vikram,21,Male,Premium,South,Tamil Nadu,Chennai,P1061,Home,Kitchen,Mixer Grinder,Prestige,3,299,20,171.64,717.6,202.68,Credit Card,Completed,Online,2025,April,2,Tuesday
+ORD1019,2025-12-12,C130,Rohan,25,Male,Premium,South,Kerala,Kochi,P1053,Electronics,Laptop,Laptop,HP,6,1499,5,1125.63,8544.3,1790.52,Debit Card,Completed,Offline,2025,December,4,Friday
+ORD1020,2025-07-22,C116,Meera,47,Female,New,South,Tamil Nadu,Chennai,P1079,Groceries,Snacks,Biscuits,Britannia,2,499,20,306.36,798.4,185.68,Debit Card,Completed,Offline,2025,July,3,Tuesday
+ORD1021,2025-02-05,C131,Divya,36,Male,Regular,West,Goa,Panaji,P1001,Groceries,Beverages,Juice,Tropicana,5,499,5,314.04,2370.25,800.05,UPI,Cancelled,Online,2025,February,1,Wednesday
+ORD1022,2025-05-20,C136,Lavanya,31,Female,Regular,West,Goa,Panaji,P1032,Groceries,Snacks,Biscuits,Britannia,1,499,25,337.86,374.25,36.39,Debit Card,Completed,Online,2025,May,2,Tuesday
+ORD1023,2025-06-20,C198,Rahul,58,Female,Regular,East,Assam,Guwahati,P1071,Clothing,Women,Kurti,Biba,1,499,0,415.92,499.0,83.08,Credit Card,Cancelled,Online,2025,June,2,Friday
+ORD1024,2025-07-09,C174,Pooja,27,Female,Regular,West,Gujarat,Ahmedabad,P1045,Electronics,Mobile,Smartphone,Samsung,4,999,25,580.26,2997.0,675.96,Net Banking,Returned,Online,2025,July,3,Wednesday
+ORD1025,2025-05-02,C120,Ananya,44,Male,Regular,West,Gujarat,Ahmedabad,P1034,Furniture,Chair,Office Chair,Ikea,3,499,15,405.01,1272.45,57.42,Cash,Completed,Online,2025,May,2,Friday
+ORD1026,2025-08-24,C144,Meera,32,Male,Regular,North,Punjab,Ludhiana,P1035,Clothing,Men,T-Shirt,Puma,2,1499,10,1112.92,2698.2,472.36,Cash,Cancelled,Offline,2025,August,3,Sunday
+ORD1027,2025-01-15,C114,Arjun,29,Female,Regular,East,Odisha,Bhubaneswar,P1055,Clothing,Men,T-Shirt,Puma,2,4999,20,3034.51,7998.4,1929.38,UPI,Returned,Online,2025,January,1,Wednesday
+ORD1028,2025-09-24,C168,Vikram,41,Female,Regular,West,Goa,Panaji,P1084,Clothing,Men,T-Shirt,Puma,2,1499,20,963.54,2398.4,471.32,Cash,Completed,Offline,2025,September,3,Wednesday
+ORD1029,2025-12-23,C137,Pooja,26,Male,Regular,East,Assam,Guwahati,P1078,Electronics,Accessories,Headphones,Sony,5,4999,20,3999.79,19996.0,-2.95,Debit Card,Completed,Online,2025,December,4,Tuesday
+ORD1030,2025-08-09,C174,Lavanya,59,Female,Regular,East,Assam,Guwahati,P1065,Furniture,Chair,Office Chair,Ikea,8,799,25,459.78,4794.0,1115.76,Net Banking,Cancelled,Offline,2025,August,3,Saturday
+ORD1031,2025-02-17,C196,Sneha,37,Male,New,North,Delhi,New Delhi,P1031,Electronics,Mobile,Smartphone,Samsung,8,499,15,336.49,3393.2,701.28,Net Banking,Completed,Offline,2025,February,1,Monday
+ORD1032,2025-09-11,C151,Sneha,27,Male,New,South,Karnataka,Bengaluru,P1022,Furniture,Chair,Office Chair,Ikea,8,299,20,186.8,1913.6,419.2,UPI,Returned,Online,2025,September,3,Thursday
+ORD1033,2025-08-26,C185,Akash,53,Female,New,East,Assam,Guwahati,P1054,Groceries,Beverages,Juice,Tropicana,8,799,25,645.95,4794.0,-373.6,Cash,Completed,Online,2025,August,3,Tuesday
+ORD1034,2025-11-23,C135,Akash,49,Male,Regular,South,Kerala,Kochi,P1030,Furniture,Table,Study Table,Nilkamal,5,2499,10,2043.95,11245.5,1025.75,UPI,Completed,Online,2025,November,4,Sunday
+ORD1035,2025-04-29,C149,Rahul,31,Male,Regular,West,Goa,Panaji,P1053,Groceries,Snacks,Biscuits,Britannia,1,999,15,666.18,849.15,182.97,Net Banking,Completed,Offline,2025,April,2,Tuesday
+ORD1036,2025-09-02,C100,Divya,37,Female,New,East,Assam,Guwahati,P1077,Groceries,Beverages,Juice,Tropicana,4,9999,5,6318.17,37996.2,12723.52,Cash,Completed,Offline,2025,September,3,Tuesday
+ORD1037,2025-06-22,C185,Rohan,28,Female,New,South,Karnataka,Bengaluru,P1072,Home,Kitchen,Mixer Grinder,Prestige,1,499,25,338.61,374.25,35.64,Cash,Completed,Online,2025,June,2,Sunday
+ORD1038,2025-05-14,C148,Sanjay,31,Female,Regular,East,Odisha,Bhubaneswar,P1032,Clothing,Women,Kurti,Biba,2,9999,0,7746.3,19998.0,4505.4,UPI,Completed,Online,2025,May,2,Wednesday
+ORD1039,2025-11-29,C108,Diya,19,Male,Regular,South,Kerala,Kochi,P1030,Electronics,Accessories,Headphones,Sony,3,9999,25,5842.58,22497.75,4970.01,Credit Card,Returned,Offline,2025,November,4,Saturday
+ORD1040,2025-07-08,C121,Lavanya,56,Male,New,North,Punjab,Ludhiana,P1074,Electronics,Laptop,Laptop,HP,1,1499,20,1129.05,1199.2,70.15,Cash,Returned,Online,2025,July,3,Tuesday
+ORD1041,2025-02-08,C175,Sneha,24,Female,New,South,Kerala,Kochi,P1044,Electronics,Mobile,Smartphone,Samsung,7,2499,0,1753.77,17493.0,5216.61,Debit Card,Completed,Offline,2025,February,1,Saturday
+ORD1042,2025-09-08,C113,Nisha,41,Female,Premium,East,West Bengal,Kolkata,P1083,Groceries,Beverages,Juice,Tropicana,5,9999,15,6806.04,42495.75,8465.55,Net Banking,Completed,Offline,2025,September,3,Monday
+ORD1043,2025-05-06,C111,Arjun,46,Male,New,East,Odisha,Bhubaneswar,P1063,Electronics,Mobile,Smartphone,Samsung,6,799,15,490.3,4074.9,1133.1,Debit Card,Completed,Offline,2025,May,2,Tuesday
+ORD1044,2025-11-02,C189,Arjun,53,Male,Regular,North,Delhi,New Delhi,P1092,Furniture,Chair,Office Chair,Ikea,7,9999,20,7773.72,55994.4,1578.36,Cash,Returned,Offline,2025,November,4,Sunday
+ORD1045,2025-01-09,C111,Meera,32,Female,Premium,West,Goa,Panaji,P1047,Home,Kitchen,Mixer Grinder,Prestige,8,2499,15,2121.62,16993.2,20.24,Net Banking,Completed,Offline,2025,January,1,Thursday
+ORD1046,2025-12-26,C158,Arjun,37,Female,Regular,North,Punjab,Ludhiana,P1095,Electronics,Laptop,Laptop,HP,3,999,5,770.81,2847.15,534.72,Debit Card,Cancelled,Offline,2025,December,4,Friday
+ORD1047,2025-02-21,C124,Meera,32,Female,Regular,South,Kerala,Kochi,P1016,Groceries,Beverages,Juice,Tropicana,5,299,0,214.09,1495.0,424.55,Credit Card,Returned,Online,2025,February,1,Friday
+ORD1048,2025-01-07,C173,Meera,48,Female,Regular,North,Delhi,New Delhi,P1061,Furniture,Table,Study Table,Nilkamal,2,499,15,348.06,848.3,152.18,Net Banking,Completed,Online,2025,January,1,Tuesday
+ORD1049,2025-03-18,C172,Meera,23,Male,Regular,East,Assam,Guwahati,P1079,Home,Kitchen,Mixer Grinder,Prestige,4,4999,15,4111.93,16996.6,548.88,Debit Card,Cancelled,Offline,2025,March,1,Tuesday
+ORD1050,2025-06-06,C172,Lavanya,21,Male,New,North,Uttar Pradesh,Lucknow,P1033,Furniture,Chair,Office Chair,Ikea,2,799,5,481.11,1518.1,555.88,UPI,Completed,Online,2025,June,2,Friday
+ORD1051,2025-07-29,C157,Lavanya,48,Female,Regular,West,Goa,Panaji,P1089,Furniture,Table,Study Table,Nilkamal,8,499,25,309.39,2994.0,518.88,Debit Card,Cancelled,Online,2025,July,3,Tuesday
+ORD1052,2025-08-06,C114,Pooja,32,Male,New,North,Delhi,New Delhi,P1021,Electronics,Mobile,Smartphone,Samsung,5,1499,15,880.37,6370.75,1968.9,Debit Card,Returned,Offline,2025,August,3,Wednesday
+ORD1053,2025-09-14,C169,Keerthi,46,Male,Premium,East,Assam,Guwahati,P1077,Clothing,Men,T-Shirt,Puma,5,299,0,184.98,1495.0,570.1,Net Banking,Cancelled,Online,2025,September,3,Sunday
+ORD1054,2025-12-11,C134,Surya,20,Male,Regular,East,Odisha,Bhubaneswar,P1074,Electronics,Accessories,Headphones,Sony,7,9999,0,6909.34,69993.0,21627.62,Cash,Completed,Offline,2025,December,4,Thursday
+ORD1055,2025-12-10,C113,Ananya,39,Female,Premium,West,Goa,Panaji,P1097,Clothing,Women,Kurti,Biba,1,9999,0,6442.91,9999.0,3556.09,Debit Card,Completed,Offline,2025,December,4,Wednesday
+ORD1056,2025-09-21,C100,Pooja,47,Female,Regular,West,Goa,Panaji,P1080,Groceries,Snacks,Biscuits,Britannia,8,299,5,188.4,2272.4,765.2,Credit Card,Completed,Offline,2025,September,3,Sunday
+ORD1057,2025-12-24,C162,Priya,19,Male,Premium,West,Goa,Panaji,P1070,Electronics,Mobile,Smartphone,Samsung,7,499,5,422.99,3318.35,357.42,UPI,Returned,Online,2025,December,4,Wednesday
+ORD1058,2025-11-28,C119,Keerthi,36,Female,Regular,East,Odisha,Bhubaneswar,P1058,Furniture,Chair,Office Chair,Ikea,3,4999,5,4131.98,14247.15,1851.21,Net Banking,Completed,Online,2025,November,4,Friday
+ORD1059,2025-05-22,C198,Nisha,39,Female,New,West,Goa,Panaji,P1075,Furniture,Table,Study Table,Nilkamal,8,799,15,568.55,5433.2,884.8,Debit Card,Completed,Offline,2025,May,2,Thursday
+ORD1060,2025-08-22,C141,Vikram,33,Female,Regular,East,West Bengal,Kolkata,P1095,Clothing,Men,T-Shirt,Puma,8,4999,15,4231.77,33993.2,139.04,Credit Card,Returned,Online,2025,August,3,Friday
+ORD1061,2025-03-06,C164,Surya,39,Male,New,East,West Bengal,Kolkata,P1058,Groceries,Beverages,Juice,Tropicana,1,799,15,648.21,679.15,30.94,Credit Card,Completed,Offline,2025,March,1,Thursday
+ORD1062,2025-05-16,C143,Lavanya,43,Male,New,East,Odisha,Bhubaneswar,P1069,Groceries,Snacks,Biscuits,Britannia,1,499,5,368.93,474.05,105.12,Debit Card,Completed,Online,2025,May,2,Friday
+ORD1063,2025-08-11,C112,Priya,46,Male,Premium,South,Tamil Nadu,Chennai,P1007,Clothing,Men,T-Shirt,Puma,5,2499,10,1697.34,11245.5,2758.8,Credit Card,Cancelled,Offline,2025,August,3,Monday
+ORD1064,2025-10-17,C187,Ananya,28,Male,Regular,East,Assam,Guwahati,P1063,Furniture,Chair,Office Chair,Ikea,3,999,15,740.63,2547.45,325.56,Cash,Completed,Online,2025,October,4,Friday
+ORD1065,2025-08-27,C136,Pooja,28,Male,Regular,West,Goa,Panaji,P1081,Furniture,Table,Study Table,Nilkamal,7,1499,15,1204.58,8919.05,486.99,Credit Card,Returned,Offline,2025,August,3,Wednesday
+ORD1066,2025-02-24,C130,Rohan,54,Female,Premium,West,Maharashtra,Mumbai,P1035,Clothing,Women,Kurti,Biba,1,299,20,231.29,239.2,7.91,Debit Card,Completed,Offline,2025,February,1,Monday
+ORD1067,2025-04-23,C181,Vikram,57,Female,Premium,North,Uttar Pradesh,Lucknow,P1080,Electronics,Laptop,Laptop,HP,1,1499,15,839.45,1274.15,434.7,Debit Card,Completed,Online,2025,April,2,Wednesday
+ORD1068,2025-06-01,C141,Nisha,29,Male,Regular,West,Goa,Panaji,P1034,Groceries,Beverages,Juice,Tropicana,3,1499,15,1259.48,3822.45,44.01,Debit Card,Completed,Online,2025,June,2,Sunday
+ORD1069,2025-08-28,C109,Rahul,32,Female,New,West,Maharashtra,Mumbai,P1001,Clothing,Women,Kurti,Biba,5,499,15,329.63,2120.75,472.6,Debit Card,Cancelled,Offline,2025,August,3,Thursday
+ORD1070,2025-11-23,C147,Priya,32,Female,Regular,West,Goa,Panaji,P1082,Furniture,Chair,Office Chair,Ikea,2,9999,25,6405.93,14998.5,2186.64,Cash,Completed,Online,2025,November,4,Sunday
+ORD1071,2025-01-24,C104,Meera,49,Male,Regular,North,Punjab,Ludhiana,P1047,Groceries,Snacks,Biscuits,Britannia,7,799,15,596.43,4754.05,579.04,Cash,Cancelled,Offline,2025,January,1,Friday
+ORD1072,2025-05-24,C104,Divya,31,Female,Regular,North,Punjab,Ludhiana,P1087,Electronics,Laptop,Laptop,HP,6,2499,0,1672.94,14994.0,4956.36,Credit Card,Completed,Offline,2025,May,2,Saturday
+ORD1073,2025-02-16,C184,Vikram,59,Male,Regular,West,Maharashtra,Mumbai,P1100,Electronics,Accessories,Headphones,Sony,4,499,20,305.46,1596.8,374.96,Credit Card,Completed,Offline,2025,February,1,Sunday
+ORD1074,2025-03-17,C176,Aarav,35,Male,New,West,Maharashtra,Mumbai,P1084,Electronics,Laptop,Laptop,HP,1,799,0,525.32,799.0,273.68,Credit Card,Cancelled,Offline,2025,March,1,Monday
+ORD1075,2025-01-09,C122,Arjun,21,Male,Premium,South,Kerala,Kochi,P1060,Electronics,Laptop,Laptop,HP,8,2499,20,1819.52,15993.6,1437.44,Cash,Cancelled,Online,2025,January,1,Thursday
+ORD1076,2025-11-11,C105,Akash,37,Female,Premium,South,Tamil Nadu,Chennai,P1051,Groceries,Snacks,Biscuits,Britannia,7,499,15,381.1,2969.05,301.35,Cash,Completed,Online,2025,November,4,Tuesday
+ORD1077,2025-06-14,C177,Rahul,22,Male,Regular,West,Gujarat,Ahmedabad,P1067,Home,Kitchen,Mixer Grinder,Prestige,5,9999,20,7315.55,39996.0,3418.25,UPI,Completed,Online,2025,June,2,Saturday
+ORD1078,2025-08-09,C157,Sneha,44,Female,New,East,Odisha,Bhubaneswar,P1040,Electronics,Laptop,Laptop,HP,7,2499,25,1565.54,13119.75,2160.97,Credit Card,Returned,Online,2025,August,3,Saturday
+ORD1079,2025-02-16,C110,Karthik,45,Male,Premium,West,Maharashtra,Mumbai,P1007,Groceries,Beverages,Juice,Tropicana,6,499,15,327.38,2544.9,580.62,Cash,Completed,Offline,2025,February,1,Sunday
+ORD1080,2025-11-04,C139,Divya,24,Male,Regular,East,West Bengal,Kolkata,P1044,Electronics,Laptop,Laptop,HP,6,499,10,360.39,2694.6,532.26,Cash,Cancelled,Online,2025,November,4,Tuesday
+ORD1081,2025-11-08,C184,Arjun,19,Male,Regular,West,Gujarat,Ahmedabad,P1000,Clothing,Men,T-Shirt,Puma,3,799,20,597.02,1917.6,126.54,UPI,Completed,Online,2025,November,4,Saturday
+ORD1082,2025-02-16,C195,Akash,31,Female,Regular,West,Maharashtra,Mumbai,P1039,Clothing,Men,T-Shirt,Puma,6,499,0,297.74,2994.0,1207.56,Net Banking,Completed,Online,2025,February,1,Sunday
+ORD1083,2025-05-20,C156,Nisha,49,Female,Regular,North,Uttar Pradesh,Lucknow,P1044,Electronics,Laptop,Laptop,HP,7,499,10,375.98,3143.7,511.84,Net Banking,Returned,Offline,2025,May,2,Tuesday
+ORD1084,2025-01-24,C128,Rohan,56,Male,Regular,West,Maharashtra,Mumbai,P1097,Electronics,Accessories,Headphones,Sony,5,1499,10,878.41,6745.5,2353.45,Cash,Returned,Online,2025,January,1,Friday
+ORD1085,2025-03-08,C148,Pooja,32,Female,Regular,South,Karnataka,Bengaluru,P1058,Electronics,Mobile,Smartphone,Samsung,2,2499,20,1696.28,3998.4,605.84,Cash,Returned,Offline,2025,March,1,Saturday
+ORD1086,2025-02-28,C151,Aarav,38,Male,New,East,Assam,Guwahati,P1011,Clothing,Men,T-Shirt,Puma,7,499,5,339.67,3318.35,940.66,Cash,Cancelled,Online,2025,February,1,Friday
+ORD1087,2025-07-22,C139,Sanjay,32,Female,New,South,Kerala,Kochi,P1067,Electronics,Laptop,Laptop,HP,4,2499,10,1919.77,8996.4,1317.32,Credit Card,Completed,Online,2025,July,3,Tuesday
+ORD1088,2025-03-16,C132,Vikram,29,Male,New,South,Tamil Nadu,Chennai,P1059,Groceries,Snacks,Biscuits,Britannia,8,2499,25,1611.46,14994.0,2102.32,Cash,Completed,Offline,2025,March,1,Sunday
+ORD1089,2025-08-15,C180,Meera,35,Male,Regular,South,Karnataka,Bengaluru,P1057,Groceries,Snacks,Biscuits,Britannia,1,299,10,239.05,269.1,30.05,UPI,Completed,Offline,2025,August,3,Friday
+ORD1090,2025-08-25,C174,Pooja,20,Female,New,North,Punjab,Ludhiana,P1060,Home,Kitchen,Mixer Grinder,Prestige,3,299,15,173.73,762.45,241.26,Debit Card,Completed,Online,2025,August,3,Monday
+ORD1091,2025-01-21,C131,Harish,46,Male,Regular,West,Gujarat,Ahmedabad,P1099,Clothing,Women,Kurti,Biba,6,299,25,222.51,1345.5,10.44,UPI,Completed,Online,2025,January,1,Tuesday
+ORD1092,2025-10-13,C186,Rohan,36,Female,Premium,North,Punjab,Ludhiana,P1074,Electronics,Laptop,Laptop,HP,3,2499,10,2099.93,6747.3,447.51,Cash,Completed,Online,2025,October,4,Monday
+ORD1093,2025-06-08,C171,Rohan,59,Female,New,South,Kerala,Kochi,P1065,Clothing,Women,Kurti,Biba,6,299,10,192.16,1614.6,461.64,Credit Card,Completed,Offline,2025,June,2,Sunday
+ORD1094,2025-04-09,C128,Rahul,27,Male,Regular,South,Kerala,Kochi,P1094,Groceries,Beverages,Juice,Tropicana,1,2499,20,1472.7,1999.2,526.5,Cash,Completed,Online,2025,April,2,Wednesday
+ORD1095,2025-04-03,C188,Lavanya,28,Female,Regular,West,Goa,Panaji,P1056,Furniture,Chair,Office Chair,Ikea,5,9999,5,7101.32,47495.25,11988.65,Debit Card,Returned,Online,2025,April,2,Thursday
+ORD1096,2025-07-08,C186,Surya,46,Female,New,East,Assam,Guwahati,P1053,Groceries,Beverages,Juice,Tropicana,3,999,20,590.93,2397.6,624.81,Debit Card,Completed,Offline,2025,July,3,Tuesday
+ORD1097,2025-07-10,C170,Priya,51,Male,Regular,North,Punjab,Ludhiana,P1065,Groceries,Snacks,Biscuits,Britannia,3,4999,0,4168.79,14997.0,2490.63,Credit Card,Returned,Offline,2025,July,3,Thursday
+ORD1098,2025-01-14,C153,Diya,43,Female,Regular,South,Karnataka,Bengaluru,P1003,Furniture,Chair,Office Chair,Ikea,6,499,25,371.75,2245.5,15.0,Credit Card,Completed,Online,2025,January,1,Tuesday
+ORD1099,2025-05-27,C160,Rahul,48,Female,Premium,South,Tamil Nadu,Chennai,P1027,Furniture,Table,Study Table,Nilkamal,3,4999,0,3913.48,14997.0,3256.56,Credit Card,Completed,Online,2025,May,2,Tuesday
+ORD1100,2025-01-25,C130,Nisha,58,Female,Regular,East,Assam,Guwahati,P1002,Groceries,Beverages,Juice,Tropicana,4,799,10,542.34,2876.4,707.04,Net Banking,Completed,Online,2025,January,1,Saturday
+ORD1101,2025-10-20,C153,Ananya,60,Male,Regular,West,Maharashtra,Mumbai,P1069,Groceries,Beverages,Juice,Tropicana,1,4999,15,2814.74,4249.15,1434.41,Cash,Completed,Offline,2025,October,4,Monday
+ORD1102,2025-01-09,C145,Karthik,40,Male,Premium,South,Kerala,Kochi,P1017,Clothing,Men,T-Shirt,Puma,1,2499,20,1628.26,1999.2,370.94,Credit Card,Returned,Offline,2025,January,1,Thursday
+ORD1103,2025-11-20,C123,Rahul,22,Female,Regular,North,Delhi,New Delhi,P1005,Furniture,Chair,Office Chair,Ikea,6,1499,20,1003.53,7195.2,1174.02,Net Banking,Returned,Offline,2025,November,4,Thursday
+ORD1104,2025-01-19,C196,Vikram,36,Female,New,South,Kerala,Kochi,P1034,Clothing,Men,T-Shirt,Puma,2,2499,15,2041.3,4248.3,165.7,Cash,Returned,Offline,2025,January,1,Sunday
+ORD1105,2025-04-06,C163,Keerthi,41,Female,New,East,West Bengal,Kolkata,P1077,Clothing,Women,Kurti,Biba,3,1499,10,870.59,4047.3,1435.53,Debit Card,Completed,Offline,2025,April,2,Sunday
+ORD1106,2025-08-17,C177,Nisha,28,Female,Regular,South,Kerala,Kochi,P1078,Clothing,Men,T-Shirt,Puma,7,1499,25,1265.17,7869.75,-986.44,UPI,Completed,Offline,2025,August,3,Sunday
+ORD1107,2025-07-06,C165,Ananya,19,Male,New,East,West Bengal,Kolkata,P1008,Electronics,Accessories,Headphones,Sony,4,2499,10,1661.48,8996.4,2350.48,Net Banking,Completed,Online,2025,July,3,Sunday
+ORD1108,2025-12-14,C157,Divya,41,Female,New,North,Uttar Pradesh,Lucknow,P1050,Clothing,Men,T-Shirt,Puma,6,1499,5,1256.4,8544.3,1005.9,UPI,Completed,Offline,2025,December,4,Sunday
+ORD1109,2025-09-23,C149,Pooja,25,Female,New,East,West Bengal,Kolkata,P1036,Home,Kitchen,Mixer Grinder,Prestige,8,999,0,590.13,7992.0,3270.96,UPI,Returned,Online,2025,September,3,Tuesday
+ORD1110,2025-08-16,C111,Sanjay,60,Female,Premium,West,Gujarat,Ahmedabad,P1091,Electronics,Accessories,Headphones,Sony,3,2499,20,1542.56,5997.6,1369.92,Credit Card,Completed,Online,2025,August,3,Saturday
+ORD1111,2025-09-10,C103,Divya,53,Female,Regular,North,Uttar Pradesh,Lucknow,P1008,Electronics,Laptop,Laptop,HP,5,4999,25,3827.54,18746.25,-391.45,Net Banking,Returned,Offline,2025,September,3,Wednesday
+ORD1112,2025-10-22,C109,Rahul,38,Male,Regular,West,Maharashtra,Mumbai,P1081,Groceries,Beverages,Juice,Tropicana,3,799,15,559.99,2037.45,357.48,UPI,Completed,Online,2025,October,4,Wednesday
+ORD1113,2025-06-05,C121,Ananya,38,Male,Regular,West,Maharashtra,Mumbai,P1025,Furniture,Table,Study Table,Nilkamal,5,799,25,512.04,2996.25,436.05,Net Banking,Completed,Online,2025,June,2,Thursday
+ORD1114,2025-10-31,C174,Rahul,28,Female,New,South,Tamil Nadu,Chennai,P1005,Electronics,Laptop,Laptop,HP,5,999,20,674.3,3996.0,624.5,UPI,Returned,Offline,2025,October,4,Friday
+ORD1115,2025-11-25,C138,Keerthi,33,Female,Regular,South,Kerala,Kochi,P1020,Electronics,Mobile,Smartphone,Samsung,8,4999,15,3445.97,33993.2,6425.44,Debit Card,Cancelled,Online,2025,November,4,Tuesday
+ORD1116,2025-06-10,C191,Sanjay,40,Female,Regular,West,Goa,Panaji,P1013,Groceries,Beverages,Juice,Tropicana,6,999,15,586.17,5094.9,1577.88,Cash,Completed,Online,2025,June,2,Tuesday
+ORD1117,2025-02-19,C106,Meera,42,Female,Regular,North,Punjab,Ludhiana,P1092,Home,Kitchen,Mixer Grinder,Prestige,6,999,5,698.78,5694.3,1501.62,Net Banking,Returned,Offline,2025,February,1,Wednesday
+ORD1118,2025-06-07,C163,Aarav,23,Female,Regular,North,Delhi,New Delhi,P1045,Home,Kitchen,Mixer Grinder,Prestige,1,299,10,208.84,269.1,60.26,Cash,Completed,Online,2025,June,2,Saturday
+ORD1119,2025-02-25,C155,Rahul,34,Female,New,West,Maharashtra,Mumbai,P1006,Clothing,Women,Kurti,Biba,4,2499,20,1590.81,7996.8,1633.56,Cash,Cancelled,Offline,2025,February,1,Tuesday
+ORD1120,2025-10-09,C135,Lavanya,57,Male,Regular,South,Karnataka,Bengaluru,P1043,Clothing,Men,T-Shirt,Puma,6,799,5,583.86,4554.3,1051.14,Cash,Cancelled,Online,2025,October,4,Thursday
+ORD1121,2025-01-24,C104,Rahul,39,Female,Regular,North,Uttar Pradesh,Lucknow,P1017,Groceries,Beverages,Juice,Tropicana,6,2499,5,1669.05,14244.3,4230.0,Net Banking,Completed,Offline,2025,January,1,Friday
+ORD1122,2025-09-17,C165,Pooja,49,Female,Regular,South,Karnataka,Bengaluru,P1086,Clothing,Men,T-Shirt,Puma,2,4999,20,3210.87,7998.4,1576.66,UPI,Cancelled,Offline,2025,September,3,Wednesday
+ORD1123,2025-05-16,C183,Surya,54,Male,Premium,East,West Bengal,Kolkata,P1080,Groceries,Beverages,Juice,Tropicana,7,799,25,497.5,4194.75,712.25,Net Banking,Completed,Online,2025,May,2,Friday
+ORD1124,2025-01-10,C156,Sanjay,44,Male,Regular,North,Punjab,Ludhiana,P1099,Groceries,Beverages,Juice,Tropicana,8,299,25,176.84,1794.0,379.28,Credit Card,Cancelled,Offline,2025,January,1,Friday
+ORD1125,2025-12-06,C161,Akash,42,Female,New,East,Assam,Guwahati,P1069,Clothing,Men,T-Shirt,Puma,6,1499,20,1042.19,7195.2,942.06,Credit Card,Completed,Offline,2025,December,4,Saturday
+ORD1126,2025-04-26,C138,Meera,31,Female,Regular,West,Goa,Panaji,P1036,Furniture,Table,Study Table,Nilkamal,2,4999,15,3976.77,8498.3,544.76,Credit Card,Completed,Online,2025,April,2,Saturday
+ORD1127,2025-05-28,C191,Karthik,40,Female,Premium,East,West Bengal,Kolkata,P1068,Furniture,Chair,Office Chair,Ikea,5,1499,5,873.57,7120.25,2752.4,Net Banking,Completed,Online,2025,May,2,Wednesday
+ORD1128,2025-01-26,C185,Akash,32,Male,Regular,East,Odisha,Bhubaneswar,P1012,Groceries,Snacks,Biscuits,Britannia,3,299,20,252.17,717.6,-38.91,Credit Card,Returned,Offline,2025,January,1,Sunday
+ORD1129,2025-09-02,C183,Vikram,36,Female,Regular,South,Tamil Nadu,Chennai,P1029,Home,Kitchen,Mixer Grinder,Prestige,1,799,15,650.92,679.15,28.23,Credit Card,Completed,Offline,2025,September,3,Tuesday
+ORD1130,2025-09-11,C123,Meera,20,Male,Regular,South,Karnataka,Bengaluru,P1058,Furniture,Table,Study Table,Nilkamal,8,799,20,551.63,5113.6,700.56,Credit Card,Completed,Offline,2025,September,3,Thursday
+ORD1131,2025-03-25,C193,Harish,59,Female,Premium,South,Kerala,Kochi,P1037,Clothing,Men,T-Shirt,Puma,4,799,20,644.67,2556.8,-21.88,Cash,Returned,Offline,2025,March,1,Tuesday
+ORD1132,2025-02-14,C151,Priya,29,Male,Regular,North,Delhi,New Delhi,P1049,Furniture,Table,Study Table,Nilkamal,4,9999,10,8361.27,35996.4,2551.32,Debit Card,Cancelled,Online,2025,February,1,Friday
+ORD1133,2025-05-14,C183,Divya,33,Male,Premium,East,Odisha,Bhubaneswar,P1051,Electronics,Accessories,Headphones,Sony,5,499,25,411.59,1871.25,-186.7,Debit Card,Completed,Online,2025,May,2,Wednesday
+ORD1134,2025-04-23,C117,Keerthi,27,Female,Premium,West,Gujarat,Ahmedabad,P1060,Groceries,Beverages,Juice,Tropicana,4,999,25,775.65,2997.0,-105.6,UPI,Cancelled,Offline,2025,April,2,Wednesday
+ORD1135,2025-09-28,C190,Divya,22,Male,Regular,North,Uttar Pradesh,Lucknow,P1019,Groceries,Beverages,Juice,Tropicana,3,2499,20,1705.7,5997.6,880.5,Credit Card,Cancelled,Offline,2025,September,3,Sunday
+ORD1136,2025-02-16,C165,Harish,21,Female,Regular,East,Odisha,Bhubaneswar,P1007,Home,Kitchen,Mixer Grinder,Prestige,8,1499,25,834.24,8994.0,2320.08,Debit Card,Completed,Online,2025,February,1,Sunday
+ORD1137,2025-10-24,C109,Diya,45,Female,Premium,South,Tamil Nadu,Chennai,P1004,Groceries,Snacks,Biscuits,Britannia,5,4999,5,3902.68,23745.25,4231.85,Cash,Completed,Offline,2025,October,4,Friday
+ORD1138,2025-08-18,C148,Rohan,23,Male,Premium,West,Maharashtra,Mumbai,P1068,Electronics,Accessories,Headphones,Sony,7,799,25,674.05,4194.75,-523.6,UPI,Completed,Offline,2025,August,3,Monday
+ORD1139,2025-08-26,C186,Pooja,45,Female,New,North,Punjab,Ludhiana,P1019,Clothing,Men,T-Shirt,Puma,5,999,25,778.87,3746.25,-148.1,UPI,Returned,Online,2025,August,3,Tuesday
+ORD1140,2025-05-04,C126,Karthik,24,Male,Regular,South,Tamil Nadu,Chennai,P1051,Electronics,Mobile,Smartphone,Samsung,8,999,20,614.57,6393.6,1477.04,UPI,Completed,Offline,2025,May,2,Sunday
+ORD1141,2025-04-30,C193,Surya,38,Female,Regular,North,Uttar Pradesh,Lucknow,P1028,Groceries,Beverages,Juice,Tropicana,7,1499,10,851.86,9443.7,3480.68,Net Banking,Completed,Offline,2025,April,2,Wednesday
+ORD1142,2025-10-12,C163,Diya,40,Female,New,West,Goa,Panaji,P1052,Clothing,Women,Kurti,Biba,3,1499,15,907.14,3822.45,1101.03,Net Banking,Returned,Online,2025,October,4,Sunday
+ORD1143,2025-04-26,C138,Rahul,47,Male,Premium,East,Assam,Guwahati,P1017,Groceries,Beverages,Juice,Tropicana,7,999,10,610.39,6293.7,2020.97,UPI,Returned,Offline,2025,April,2,Saturday
+ORD1144,2025-02-17,C168,Vikram,21,Female,Regular,South,Tamil Nadu,Chennai,P1097,Furniture,Chair,Office Chair,Ikea,4,9999,5,8107.61,37996.2,5565.76,Debit Card,Completed,Online,2025,February,1,Monday
+ORD1145,2025-04-19,C124,Priya,48,Male,Premium,North,Punjab,Ludhiana,P1070,Furniture,Chair,Office Chair,Ikea,6,1499,15,1034.12,7644.9,1440.18,Debit Card,Completed,Offline,2025,April,2,Saturday
+ORD1146,2025-07-04,C165,Keerthi,47,Male,New,East,Odisha,Bhubaneswar,P1047,Furniture,Chair,Office Chair,Ikea,6,4999,0,3593.07,29994.0,8435.58,Credit Card,Completed,Online,2025,July,3,Friday
+ORD1147,2025-05-14,C170,Surya,55,Female,Regular,North,Punjab,Ludhiana,P1048,Furniture,Chair,Office Chair,Ikea,4,9999,20,7463.08,31996.8,2144.48,Debit Card,Completed,Offline,2025,May,2,Wednesday
+ORD1148,2025-11-25,C194,Keerthi,47,Male,Premium,West,Maharashtra,Mumbai,P1092,Electronics,Accessories,Headphones,Sony,8,799,20,676.83,5113.6,-301.04,UPI,Cancelled,Online,2025,November,4,Tuesday
+ORD1149,2025-02-08,C185,Diya,18,Female,Regular,North,Delhi,New Delhi,P1001,Electronics,Accessories,Headphones,Sony,4,9999,10,5680.78,35996.4,13273.28,Net Banking,Returned,Offline,2025,February,1,Saturday
+ORD1150,2025-01-09,C100,Pooja,53,Female,Regular,West,Goa,Panaji,P1002,Furniture,Table,Study Table,Nilkamal,7,799,0,659.51,5593.0,976.43,Net Banking,Completed,Online,2025,January,1,Thursday
+ORD1151,2025-04-09,C179,Akash,34,Female,Regular,East,West Bengal,Kolkata,P1051,Clothing,Men,T-Shirt,Puma,8,999,25,617.14,5994.0,1056.88,UPI,Completed,Online,2025,April,2,Wednesday
+ORD1152,2025-07-27,C148,Rohan,53,Female,Regular,South,Kerala,Kochi,P1010,Electronics,Accessories,Headphones,Sony,8,4999,25,3925.78,29994.0,-1412.24,Net Banking,Completed,Online,2025,July,3,Sunday
+ORD1153,2025-04-28,C127,Surya,48,Female,Regular,South,Kerala,Kochi,P1069,Furniture,Table,Study Table,Nilkamal,1,799,10,443.2,719.1,275.9,Credit Card,Cancelled,Online,2025,April,2,Monday
+ORD1154,2025-12-31,C150,Karthik,37,Male,Premium,East,Assam,Guwahati,P1042,Groceries,Beverages,Juice,Tropicana,7,799,25,613.03,4194.75,-96.46,Net Banking,Completed,Online,2025,December,4,Wednesday
+ORD1155,2025-02-20,C155,Sneha,22,Female,Premium,East,Odisha,Bhubaneswar,P1081,Electronics,Mobile,Smartphone,Samsung,5,9999,15,6183.8,42495.75,11576.75,Net Banking,Returned,Offline,2025,February,1,Thursday
+ORD1156,2025-04-06,C187,Surya,60,Female,Regular,West,Maharashtra,Mumbai,P1010,Electronics,Laptop,Laptop,HP,5,799,15,610.04,3395.75,345.55,Credit Card,Returned,Offline,2025,April,2,Sunday
+ORD1157,2025-07-04,C113,Karthik,18,Female,Regular,West,Maharashtra,Mumbai,P1011,Electronics,Accessories,Headphones,Sony,3,4999,15,3584.76,12747.45,1993.17,Net Banking,Returned,Online,2025,July,3,Friday
+ORD1158,2025-01-14,C111,Divya,53,Male,Premium,West,Gujarat,Ahmedabad,P1037,Electronics,Mobile,Smartphone,Samsung,7,4999,0,3836.5,34993.0,8137.5,Net Banking,Completed,Online,2025,January,1,Tuesday
+ORD1159,2025-12-17,C148,Ananya,26,Female,Regular,East,West Bengal,Kolkata,P1021,Electronics,Laptop,Laptop,HP,7,1499,15,959.25,8919.05,2204.3,UPI,Completed,Offline,2025,December,4,Wednesday
+ORD1160,2025-05-07,C192,Keerthi,56,Male,Regular,North,Punjab,Ludhiana,P1050,Electronics,Mobile,Smartphone,Samsung,6,4999,10,3409.65,26994.6,6536.7,Cash,Cancelled,Online,2025,May,2,Wednesday
+ORD1161,2025-06-03,C141,Lavanya,30,Female,Regular,East,Odisha,Bhubaneswar,P1094,Furniture,Table,Study Table,Nilkamal,8,999,10,662.15,7192.8,1895.6,Cash,Completed,Online,2025,June,2,Tuesday
+ORD1162,2025-10-16,C125,Surya,52,Male,Premium,South,Kerala,Kochi,P1090,Groceries,Snacks,Biscuits,Britannia,4,9999,10,7993.05,35996.4,4024.2,UPI,Returned,Offline,2025,October,4,Thursday
+ORD1163,2025-03-13,C181,Meera,33,Female,Premium,East,Odisha,Bhubaneswar,P1057,Electronics,Laptop,Laptop,HP,8,4999,20,3509.22,31993.6,3919.84,Cash,Cancelled,Online,2025,March,1,Thursday
+ORD1164,2025-07-04,C189,Pooja,56,Male,Regular,North,Uttar Pradesh,Lucknow,P1021,Clothing,Men,T-Shirt,Puma,1,4999,10,4197.74,4499.1,301.36,Cash,Completed,Online,2025,July,3,Friday
+ORD1165,2025-02-20,C133,Sneha,50,Male,Regular,East,Odisha,Bhubaneswar,P1088,Home,Kitchen,Mixer Grinder,Prestige,3,2499,0,1736.38,7497.0,2287.86,Debit Card,Returned,Online,2025,February,1,Thursday
+ORD1166,2025-03-01,C193,Rahul,40,Female,Regular,North,Uttar Pradesh,Lucknow,P1044,Groceries,Snacks,Biscuits,Britannia,8,499,15,382.53,3393.2,332.96,Cash,Completed,Online,2025,March,1,Saturday
+ORD1167,2025-06-03,C105,Priya,19,Female,Premium,North,Uttar Pradesh,Lucknow,P1066,Furniture,Chair,Office Chair,Ikea,3,799,10,573.65,2157.3,436.35,Cash,Completed,Offline,2025,June,2,Tuesday
+ORD1168,2025-11-19,C123,Ananya,58,Female,Regular,North,Punjab,Ludhiana,P1054,Home,Kitchen,Mixer Grinder,Prestige,7,299,25,183.72,1569.75,283.71,Debit Card,Completed,Online,2025,November,4,Wednesday
+ORD1169,2025-10-02,C123,Divya,38,Male,Regular,West,Goa,Panaji,P1067,Groceries,Snacks,Biscuits,Britannia,6,4999,20,3338.15,23995.2,3966.3,UPI,Completed,Offline,2025,October,4,Thursday
+ORD1170,2025-08-23,C179,Ananya,37,Male,Premium,West,Maharashtra,Mumbai,P1039,Furniture,Chair,Office Chair,Ikea,2,799,10,605.67,1438.2,226.86,Net Banking,Returned,Offline,2025,August,3,Saturday
+ORD1171,2025-11-02,C117,Surya,42,Female,Regular,North,Uttar Pradesh,Lucknow,P1062,Electronics,Accessories,Headphones,Sony,5,799,5,514.85,3795.25,1221.0,Cash,Cancelled,Online,2025,November,4,Sunday
+ORD1172,2025-07-03,C101,Keerthi,26,Male,New,East,Odisha,Bhubaneswar,P1053,Groceries,Snacks,Biscuits,Britannia,8,9999,5,5747.44,75992.4,30012.88,UPI,Completed,Offline,2025,July,3,Thursday
+ORD1173,2025-01-17,C135,Sneha,52,Female,Regular,East,Assam,Guwahati,P1070,Groceries,Snacks,Biscuits,Britannia,2,499,10,390.48,898.2,117.24,Debit Card,Cancelled,Online,2025,January,1,Friday
+ORD1174,2025-08-14,C169,Vikram,45,Male,Premium,North,Punjab,Ludhiana,P1057,Electronics,Mobile,Smartphone,Samsung,5,2499,0,1703.62,12495.0,3976.9,UPI,Completed,Online,2025,August,3,Thursday
+ORD1175,2025-10-29,C188,Divya,57,Female,Regular,North,Delhi,New Delhi,P1007,Furniture,Chair,Office Chair,Ikea,6,1499,20,1066.73,7195.2,794.82,Debit Card,Completed,Offline,2025,October,4,Wednesday
+ORD1176,2025-10-21,C134,Akash,24,Male,New,East,West Bengal,Kolkata,P1083,Furniture,Table,Study Table,Nilkamal,3,799,5,474.5,2277.15,853.65,Debit Card,Completed,Offline,2025,October,4,Tuesday
+ORD1177,2025-09-08,C118,Surya,58,Female,Premium,East,Odisha,Bhubaneswar,P1081,Electronics,Laptop,Laptop,HP,2,4999,20,3873.93,7998.4,250.54,Debit Card,Returned,Offline,2025,September,3,Monday
+ORD1178,2025-06-17,C174,Aarav,23,Female,Premium,West,Maharashtra,Mumbai,P1050,Groceries,Beverages,Juice,Tropicana,4,4999,5,3491.37,18996.2,5030.72,Debit Card,Completed,Offline,2025,June,2,Tuesday
+ORD1179,2025-10-08,C173,Rahul,54,Female,New,South,Tamil Nadu,Chennai,P1080,Electronics,Laptop,Laptop,HP,8,299,0,247.82,2392.0,409.44,Credit Card,Returned,Offline,2025,October,4,Wednesday
+ORD1180,2025-01-01,C154,Vikram,26,Female,Regular,West,Maharashtra,Mumbai,P1032,Clothing,Men,T-Shirt,Puma,2,2499,25,2052.03,3748.5,-355.56,Credit Card,Completed,Offline,2025,January,1,Wednesday
+ORD1181,2025-11-17,C139,Sneha,45,Male,Premium,South,Tamil Nadu,Chennai,P1009,Groceries,Snacks,Biscuits,Britannia,3,999,20,753.24,2397.6,137.88,UPI,Completed,Offline,2025,November,4,Monday
+ORD1182,2025-03-03,C154,Rahul,48,Male,Regular,South,Kerala,Kochi,P1013,Electronics,Laptop,Laptop,HP,6,2499,10,1477.26,13494.6,4631.04,Credit Card,Completed,Online,2025,March,1,Monday
+ORD1183,2025-09-29,C172,Aarav,57,Male,Regular,North,Uttar Pradesh,Lucknow,P1052,Electronics,Accessories,Headphones,Sony,8,999,0,818.16,7992.0,1446.72,Credit Card,Completed,Offline,2025,September,3,Monday
+ORD1184,2025-06-29,C154,Sanjay,26,Male,Regular,South,Tamil Nadu,Chennai,P1076,Groceries,Beverages,Juice,Tropicana,5,299,25,243.01,1121.25,-93.8,Credit Card,Cancelled,Online,2025,June,2,Sunday
+ORD1185,2025-07-20,C137,Diya,33,Female,Regular,North,Punjab,Ludhiana,P1009,Home,Kitchen,Mixer Grinder,Prestige,1,2499,10,1473.4,2249.1,775.7,Net Banking,Returned,Offline,2025,July,3,Sunday
+ORD1186,2025-10-07,C187,Ananya,48,Male,Regular,South,Tamil Nadu,Chennai,P1027,Furniture,Table,Study Table,Nilkamal,1,299,15,209.89,254.15,44.26,Net Banking,Returned,Offline,2025,October,4,Tuesday
+ORD1187,2025-12-26,C151,Karthik,58,Male,Regular,West,Maharashtra,Mumbai,P1026,Groceries,Beverages,Juice,Tropicana,3,2499,15,1814.1,6372.45,930.15,UPI,Completed,Offline,2025,December,4,Friday
+ORD1188,2025-05-03,C107,Sneha,23,Female,Regular,South,Karnataka,Bengaluru,P1015,Electronics,Accessories,Headphones,Sony,1,799,25,442.17,599.25,157.08,Cash,Completed,Offline,2025,May,2,Saturday
+ORD1189,2025-03-27,C147,Rahul,35,Male,New,South,Karnataka,Bengaluru,P1034,Clothing,Women,Kurti,Biba,2,1499,25,1262.93,2248.5,-277.36,UPI,Returned,Offline,2025,March,1,Thursday
+ORD1190,2025-09-19,C146,Diya,49,Male,Regular,West,Maharashtra,Mumbai,P1086,Home,Kitchen,Mixer Grinder,Prestige,2,999,25,701.94,1498.5,94.62,UPI,Completed,Online,2025,September,3,Friday
+ORD1191,2025-01-24,C160,Divya,42,Male,Regular,South,Kerala,Kochi,P1028,Clothing,Women,Kurti,Biba,6,999,15,823.93,5094.9,151.32,Debit Card,Completed,Online,2025,January,1,Friday
+ORD1192,2025-10-20,C147,Priya,50,Male,Regular,South,Karnataka,Bengaluru,P1059,Electronics,Laptop,Laptop,HP,5,1499,10,863.3,6745.5,2429.0,Cash,Completed,Offline,2025,October,4,Monday
+ORD1193,2025-04-13,C137,Surya,37,Male,Regular,East,West Bengal,Kolkata,P1097,Groceries,Beverages,Juice,Tropicana,4,799,0,662.95,3196.0,544.2,UPI,Completed,Offline,2025,April,2,Sunday
+ORD1194,2025-11-22,C188,Aarav,39,Male,New,East,Assam,Guwahati,P1013,Furniture,Table,Study Table,Nilkamal,4,999,15,696.91,3396.6,608.96,UPI,Completed,Offline,2025,November,4,Saturday
+ORD1195,2025-02-17,C105,Sneha,51,Female,Premium,West,Gujarat,Ahmedabad,P1074,Electronics,Laptop,Laptop,HP,2,799,25,636.0,1198.5,-73.5,UPI,Cancelled,Online,2025,February,1,Monday
+ORD1196,2025-08-11,C184,Rahul,33,Female,Regular,West,Gujarat,Ahmedabad,P1040,Clothing,Men,T-Shirt,Puma,8,1499,5,858.04,11392.4,4528.08,Credit Card,Completed,Online,2025,August,3,Monday
+ORD1197,2025-03-21,C113,Ananya,46,Female,Regular,South,Kerala,Kochi,P1098,Clothing,Men,T-Shirt,Puma,4,9999,10,6889.35,35996.4,8439.0,UPI,Completed,Online,2025,March,1,Friday
+ORD1198,2025-12-18,C138,Lavanya,20,Male,New,West,Maharashtra,Mumbai,P1091,Electronics,Laptop,Laptop,HP,4,2499,15,1759.39,8496.6,1459.04,Debit Card,Completed,Online,2025,December,4,Thursday
+ORD1199,2025-01-16,C151,Harish,53,Male,Regular,South,Tamil Nadu,Chennai,P1001,Electronics,Laptop,Laptop,HP,1,999,5,608.83,949.05,340.22,Cash,Completed,Online,2025,January,1,Thursday
+ORD1200,2025-10-26,C175,Arjun,22,Male,New,North,Uttar Pradesh,Lucknow,P1016,Groceries,Snacks,Biscuits,Britannia,2,2499,0,1406.46,4998.0,2185.08,Cash,Completed,Online,2025,October,4,Sunday
+ORD1201,2025-10-21,C155,Rohan,49,Male,Regular,East,West Bengal,Kolkata,P1027,Clothing,Men,T-Shirt,Puma,3,1499,10,1025.02,4047.3,972.24,Credit Card,Completed,Online,2025,October,4,Tuesday
+ORD1202,2025-11-28,C137,Keerthi,44,Female,Regular,West,Gujarat,Ahmedabad,P1053,Electronics,Accessories,Headphones,Sony,4,999,25,847.38,2997.0,-392.52,Net Banking,Completed,Offline,2025,November,4,Friday
+ORD1203,2025-07-03,C161,Pooja,49,Female,New,West,Gujarat,Ahmedabad,P1023,Furniture,Table,Study Table,Nilkamal,1,2499,20,1538.65,1999.2,460.55,Debit Card,Completed,Offline,2025,July,3,Thursday
+ORD1204,2025-09-29,C145,Surya,32,Male,Regular,North,Punjab,Ludhiana,P1094,Groceries,Beverages,Juice,Tropicana,1,999,20,803.15,799.2,-3.95,Cash,Completed,Online,2025,September,3,Monday
+ORD1205,2025-04-01,C130,Surya,38,Female,New,South,Kerala,Kochi,P1072,Clothing,Men,T-Shirt,Puma,3,999,15,711.92,2547.45,411.69,Credit Card,Returned,Online,2025,April,2,Tuesday
+ORD1206,2025-02-16,C107,Sneha,56,Male,Regular,East,West Bengal,Kolkata,P1078,Clothing,Men,T-Shirt,Puma,4,799,10,611.3,2876.4,431.2,Debit Card,Completed,Online,2025,February,1,Sunday
+ORD1207,2025-03-17,C175,Rahul,25,Female,New,West,Goa,Panaji,P1075,Clothing,Women,Kurti,Biba,2,2499,10,1616.31,4498.2,1265.58,Credit Card,Returned,Offline,2025,March,1,Monday
+ORD1208,2025-11-29,C140,Ananya,53,Female,Regular,North,Punjab,Ludhiana,P1093,Furniture,Table,Study Table,Nilkamal,5,799,5,614.15,3795.25,724.5,Net Banking,Returned,Online,2025,November,4,Saturday
+ORD1209,2025-04-04,C177,Sanjay,57,Male,Premium,South,Karnataka,Bengaluru,P1042,Electronics,Accessories,Headphones,Sony,2,999,10,843.87,1798.2,110.46,Credit Card,Completed,Offline,2025,April,2,Friday
+ORD1210,2025-08-17,C101,Arjun,31,Male,Premium,West,Gujarat,Ahmedabad,P1092,Electronics,Laptop,Laptop,HP,1,299,15,203.76,254.15,50.39,Cash,Completed,Offline,2025,August,3,Sunday
+ORD1211,2025-09-10,C148,Divya,52,Female,Regular,East,Assam,Guwahati,P1020,Furniture,Chair,Office Chair,Ikea,8,499,0,318.6,3992.0,1443.2,Debit Card,Completed,Online,2025,September,3,Wednesday
+ORD1212,2025-02-07,C143,Ananya,42,Male,Premium,South,Karnataka,Bengaluru,P1078,Home,Kitchen,Mixer Grinder,Prestige,8,299,15,248.99,2033.2,41.28,Credit Card,Cancelled,Offline,2025,February,1,Friday
+ORD1213,2025-03-22,C106,Priya,39,Male,New,East,Assam,Guwahati,P1092,Groceries,Beverages,Juice,Tropicana,5,1499,10,931.28,6745.5,2089.1,UPI,Returned,Offline,2025,March,1,Saturday
+ORD1214,2025-03-20,C106,Divya,18,Female,Regular,East,West Bengal,Kolkata,P1003,Electronics,Laptop,Laptop,HP,4,799,25,509.4,2397.0,359.4,UPI,Returned,Online,2025,March,1,Thursday
+ORD1215,2025-06-07,C150,Keerthi,49,Female,Regular,East,West Bengal,Kolkata,P1048,Clothing,Men,T-Shirt,Puma,6,799,15,450.14,4074.9,1374.06,Cash,Returned,Offline,2025,June,2,Saturday
+ORD1216,2025-04-26,C134,Surya,21,Male,New,South,Tamil Nadu,Chennai,P1069,Clothing,Men,T-Shirt,Puma,7,999,20,567.73,5594.4,1620.29,Cash,Cancelled,Offline,2025,April,2,Saturday
+ORD1217,2025-10-02,C187,Keerthi,54,Male,Regular,South,Karnataka,Bengaluru,P1064,Electronics,Mobile,Smartphone,Samsung,3,499,15,300.33,1272.45,371.46,Credit Card,Completed,Online,2025,October,4,Thursday
+ORD1218,2025-03-06,C105,Nisha,23,Female,Regular,North,Uttar Pradesh,Lucknow,P1040,Furniture,Table,Study Table,Nilkamal,2,499,15,357.74,848.3,132.82,Net Banking,Completed,Offline,2025,March,1,Thursday
+ORD1219,2025-09-24,C158,Aarav,57,Female,Regular,North,Delhi,New Delhi,P1075,Home,Kitchen,Mixer Grinder,Prestige,2,499,20,391.15,798.4,16.1,Debit Card,Cancelled,Offline,2025,September,3,Wednesday
+ORD1220,2025-07-30,C133,Rohan,59,Female,Premium,East,West Bengal,Kolkata,P1035,Electronics,Accessories,Headphones,Sony,7,799,20,585.34,4474.4,377.02,Cash,Completed,Offline,2025,July,3,Wednesday
+ORD1221,2025-06-19,C188,Sneha,21,Female,New,West,Maharashtra,Mumbai,P1038,Clothing,Men,T-Shirt,Puma,5,1499,15,1210.4,6370.75,318.75,UPI,Completed,Online,2025,June,2,Thursday
+ORD1222,2025-06-03,C195,Harish,38,Female,Premium,South,Tamil Nadu,Chennai,P1027,Groceries,Snacks,Biscuits,Britannia,7,9999,20,8100.76,55994.4,-710.92,UPI,Cancelled,Online,2025,June,2,Tuesday
+ORD1223,2025-02-03,C139,Akash,43,Male,New,South,Tamil Nadu,Chennai,P1025,Furniture,Chair,Office Chair,Ikea,1,999,0,686.25,999.0,312.75,Debit Card,Completed,Offline,2025,February,1,Monday
+ORD1224,2025-07-08,C159,Akash,43,Male,Premium,North,Punjab,Ludhiana,P1076,Groceries,Snacks,Biscuits,Britannia,8,799,15,580.13,5433.2,792.16,Debit Card,Completed,Online,2025,July,3,Tuesday
+ORD1225,2025-05-13,C195,Karthik,36,Male,Regular,North,Uttar Pradesh,Lucknow,P1028,Furniture,Chair,Office Chair,Ikea,4,999,10,744.73,3596.4,617.48,Net Banking,Completed,Online,2025,May,2,Tuesday
+ORD1226,2025-08-31,C116,Ananya,56,Male,Regular,West,Goa,Panaji,P1054,Furniture,Table,Study Table,Nilkamal,7,2499,15,1563.37,14869.05,3925.46,Cash,Completed,Offline,2025,August,3,Sunday
+ORD1227,2025-10-27,C113,Aarav,50,Female,Premium,West,Gujarat,Ahmedabad,P1061,Electronics,Laptop,Laptop,HP,2,2499,10,1854.7,4498.2,788.8,Debit Card,Completed,Offline,2025,October,4,Monday
+ORD1228,2025-04-07,C119,Akash,33,Male,New,East,Assam,Guwahati,P1087,Clothing,Men,T-Shirt,Puma,3,299,25,209.06,672.75,45.57,Debit Card,Completed,Offline,2025,April,2,Monday
+ORD1229,2025-07-27,C149,Diya,55,Male,Regular,North,Uttar Pradesh,Lucknow,P1081,Groceries,Beverages,Juice,Tropicana,8,2499,20,1599.51,15993.6,3197.52,Credit Card,Cancelled,Online,2025,July,3,Sunday
+ORD1230,2025-05-31,C112,Keerthi,26,Female,Premium,North,Uttar Pradesh,Lucknow,P1083,Clothing,Men,T-Shirt,Puma,2,999,10,616.38,1798.2,565.44,Debit Card,Returned,Offline,2025,May,2,Saturday
+ORD1231,2025-07-10,C133,Surya,36,Female,New,East,West Bengal,Kolkata,P1074,Home,Kitchen,Mixer Grinder,Prestige,2,9999,5,7000.73,18998.1,4996.64,Cash,Cancelled,Offline,2025,July,3,Thursday
+ORD1232,2025-07-31,C106,Rahul,26,Male,Regular,East,West Bengal,Kolkata,P1091,Clothing,Men,T-Shirt,Puma,3,499,15,324.24,1272.45,299.73,Credit Card,Completed,Online,2025,July,3,Thursday
+ORD1233,2025-01-03,C157,Arjun,31,Male,Premium,North,Punjab,Ludhiana,P1016,Electronics,Laptop,Laptop,HP,7,4999,15,3392.86,29744.05,5994.03,Cash,Returned,Online,2025,January,1,Friday
+ORD1234,2025-01-20,C168,Vikram,41,Male,New,North,Delhi,New Delhi,P1080,Electronics,Mobile,Smartphone,Samsung,4,999,25,812.28,2997.0,-252.12,Debit Card,Completed,Online,2025,January,1,Monday
+ORD1235,2025-07-16,C164,Surya,37,Male,Regular,South,Karnataka,Bengaluru,P1058,Furniture,Table,Study Table,Nilkamal,6,4999,25,4242.36,22495.5,-2958.66,Debit Card,Returned,Offline,2025,July,3,Wednesday
+ORD1236,2025-04-07,C121,Rohan,19,Male,Regular,North,Delhi,New Delhi,P1075,Electronics,Mobile,Smartphone,Samsung,3,499,10,380.9,1347.3,204.6,UPI,Returned,Offline,2025,April,2,Monday
+ORD1237,2025-10-01,C179,Diya,56,Male,Premium,South,Tamil Nadu,Chennai,P1053,Electronics,Laptop,Laptop,HP,8,4999,0,3570.21,39992.0,11430.32,Cash,Completed,Online,2025,October,4,Wednesday
+ORD1238,2025-12-22,C187,Aarav,37,Female,Premium,West,Goa,Panaji,P1089,Home,Kitchen,Mixer Grinder,Prestige,3,4999,0,3516.67,14997.0,4446.99,Net Banking,Completed,Offline,2025,December,4,Monday
+ORD1239,2025-02-28,C113,Keerthi,30,Male,New,North,Punjab,Ludhiana,P1037,Clothing,Women,Kurti,Biba,3,299,20,208.97,717.6,90.69,Credit Card,Returned,Offline,2025,February,1,Friday
+ORD1240,2025-05-01,C100,Aarav,60,Male,New,East,West Bengal,Kolkata,P1099,Electronics,Laptop,Laptop,HP,2,499,10,370.91,898.2,156.38,Cash,Completed,Offline,2025,May,2,Thursday
+ORD1241,2025-08-26,C106,Priya,29,Male,New,West,Goa,Panaji,P1054,Clothing,Men,T-Shirt,Puma,2,499,0,275.9,998.0,446.2,Credit Card,Completed,Offline,2025,August,3,Tuesday
+ORD1242,2025-07-03,C156,Lavanya,35,Male,Regular,West,Maharashtra,Mumbai,P1051,Electronics,Laptop,Laptop,HP,7,9999,10,8006.32,62993.7,6949.46,Cash,Returned,Online,2025,July,3,Thursday
+ORD1243,2025-02-27,C116,Diya,28,Male,Regular,East,Assam,Guwahati,P1023,Groceries,Snacks,Biscuits,Britannia,7,2499,20,1396.05,13994.4,4222.05,Credit Card,Returned,Offline,2025,February,1,Thursday
+ORD1244,2025-02-27,C152,Harish,20,Male,Regular,West,Maharashtra,Mumbai,P1098,Groceries,Beverages,Juice,Tropicana,4,2499,20,1766.62,7996.8,930.32,Net Banking,Completed,Offline,2025,February,1,Thursday
+ORD1245,2025-12-05,C193,Sneha,48,Female,Premium,East,West Bengal,Kolkata,P1078,Groceries,Beverages,Juice,Tropicana,1,299,25,248.26,224.25,-24.01,Net Banking,Returned,Offline,2025,December,4,Friday
+ORD1246,2025-03-26,C109,Keerthi,38,Male,Regular,West,Maharashtra,Mumbai,P1028,Groceries,Beverages,Juice,Tropicana,7,4999,5,2867.67,33243.35,13169.66,Cash,Cancelled,Offline,2025,March,1,Wednesday
+ORD1247,2025-02-15,C163,Harish,38,Male,New,South,Tamil Nadu,Chennai,P1052,Clothing,Women,Kurti,Biba,1,299,0,235.47,299.0,63.53,Net Banking,Completed,Online,2025,February,1,Saturday
+ORD1248,2025-12-02,C185,Harish,39,Female,New,North,Punjab,Ludhiana,P1071,Clothing,Men,T-Shirt,Puma,8,2499,25,1713.71,14994.0,1284.32,UPI,Completed,Online,2025,December,4,Tuesday
+ORD1249,2025-06-24,C145,Meera,53,Female,Premium,South,Tamil Nadu,Chennai,P1017,Groceries,Snacks,Biscuits,Britannia,7,499,10,365.89,3143.7,582.47,Credit Card,Completed,Offline,2025,June,2,Tuesday
+ORD1250,2025-04-21,C158,Vikram,39,Male,New,South,Kerala,Kochi,P1015,Home,Kitchen,Mixer Grinder,Prestige,8,9999,25,7267.22,59994.0,1856.24,Net Banking,Completed,Offline,2025,April,2,Monday
+ORD1251,2025-01-03,C167,Diya,53,Female,New,East,Assam,Guwahati,P1088,Electronics,Accessories,Headphones,Sony,3,799,0,532.31,2397.0,800.07,Net Banking,Cancelled,Offline,2025,January,1,Friday
+ORD1252,2025-09-16,C149,Nisha,56,Male,Regular,West,Gujarat,Ahmedabad,P1017,Groceries,Snacks,Biscuits,Britannia,3,4999,20,3799.26,11997.6,599.82,Net Banking,Completed,Offline,2025,September,3,Tuesday
+ORD1253,2025-12-31,C194,Pooja,58,Male,Regular,West,Goa,Panaji,P1086,Clothing,Men,T-Shirt,Puma,3,799,20,569.49,1917.6,209.13,Debit Card,Completed,Offline,2025,December,4,Wednesday
+ORD1254,2025-10-15,C161,Surya,54,Female,Premium,West,Gujarat,Ahmedabad,P1066,Electronics,Mobile,Smartphone,Samsung,2,299,15,177.49,508.3,153.32,UPI,Completed,Offline,2025,October,4,Wednesday
+ORD1255,2025-03-24,C136,Arjun,27,Male,Premium,West,Maharashtra,Mumbai,P1004,Groceries,Beverages,Juice,Tropicana,6,9999,0,7347.59,59994.0,15908.46,Net Banking,Completed,Offline,2025,March,1,Monday
+ORD1256,2025-05-02,C165,Meera,60,Male,New,East,Odisha,Bhubaneswar,P1070,Clothing,Men,T-Shirt,Puma,1,299,25,187.0,224.25,37.25,Net Banking,Returned,Online,2025,May,2,Friday
+ORD1257,2025-11-21,C190,Divya,55,Male,New,North,Punjab,Ludhiana,P1022,Groceries,Snacks,Biscuits,Britannia,2,799,5,615.65,1518.1,286.8,UPI,Returned,Online,2025,November,4,Friday
+ORD1258,2025-08-08,C135,Pooja,34,Male,Regular,West,Maharashtra,Mumbai,P1059,Clothing,Men,T-Shirt,Puma,3,299,5,247.75,852.15,108.9,Net Banking,Completed,Offline,2025,August,3,Friday
+ORD1259,2025-09-09,C173,Pooja,40,Male,New,West,Goa,Panaji,P1023,Furniture,Chair,Office Chair,Ikea,2,799,15,569.63,1358.3,219.04,Cash,Completed,Offline,2025,September,3,Tuesday
+ORD1260,2025-04-24,C127,Sanjay,39,Female,Regular,East,Assam,Guwahati,P1014,Electronics,Mobile,Smartphone,Samsung,6,9999,5,8212.67,56994.3,7718.28,Net Banking,Cancelled,Online,2025,April,2,Thursday
+ORD1261,2025-01-21,C187,Sanjay,42,Male,Regular,West,Maharashtra,Mumbai,P1098,Groceries,Beverages,Juice,Tropicana,6,9999,15,5630.99,50994.9,17208.96,Credit Card,Completed,Online,2025,January,1,Tuesday
+ORD1262,2025-02-19,C121,Pooja,52,Male,Premium,North,Uttar Pradesh,Lucknow,P1087,Furniture,Chair,Office Chair,Ikea,7,499,5,354.95,3318.35,833.7,Cash,Completed,Online,2025,February,1,Wednesday
+ORD1263,2025-01-13,C158,Sanjay,20,Male,Regular,North,Punjab,Ludhiana,P1009,Groceries,Beverages,Juice,Tropicana,4,1499,15,998.95,5096.6,1100.8,Cash,Returned,Offline,2025,January,1,Monday
+ORD1264,2025-01-09,C149,Priya,52,Male,Premium,South,Kerala,Kochi,P1005,Home,Kitchen,Mixer Grinder,Prestige,2,2499,20,1454.02,3998.4,1090.36,Debit Card,Cancelled,Online,2025,January,1,Thursday
+ORD1265,2025-05-25,C197,Harish,42,Female,New,South,Karnataka,Bengaluru,P1068,Electronics,Accessories,Headphones,Sony,4,799,25,533.17,2397.0,264.32,Net Banking,Completed,Online,2025,May,2,Sunday
+ORD1266,2025-06-02,C186,Divya,18,Male,Regular,South,Kerala,Kochi,P1050,Home,Kitchen,Mixer Grinder,Prestige,2,1499,5,1160.96,2848.1,526.18,Debit Card,Completed,Offline,2025,June,2,Monday
+ORD1267,2025-11-27,C165,Rahul,28,Male,Regular,West,Maharashtra,Mumbai,P1023,Electronics,Laptop,Laptop,HP,1,9999,25,7148.28,7499.25,350.97,Debit Card,Completed,Offline,2025,November,4,Thursday
+ORD1268,2025-02-20,C125,Surya,49,Female,Regular,North,Delhi,New Delhi,P1079,Furniture,Table,Study Table,Nilkamal,2,999,10,695.06,1798.2,408.08,Debit Card,Cancelled,Offline,2025,February,1,Thursday
+ORD1269,2025-12-22,C174,Rahul,54,Female,New,East,West Bengal,Kolkata,P1040,Electronics,Mobile,Smartphone,Samsung,4,999,25,771.17,2997.0,-87.68,Cash,Completed,Offline,2025,December,4,Monday
+ORD1270,2025-03-10,C186,Sanjay,48,Female,Regular,West,Gujarat,Ahmedabad,P1013,Groceries,Beverages,Juice,Tropicana,3,499,10,403.0,1347.3,138.3,Credit Card,Cancelled,Online,2025,March,1,Monday
+ORD1271,2025-05-15,C193,Karthik,22,Male,New,South,Kerala,Kochi,P1051,Home,Kitchen,Mixer Grinder,Prestige,4,299,20,187.83,956.8,205.48,Net Banking,Returned,Online,2025,May,2,Thursday
+ORD1272,2025-07-07,C150,Sneha,55,Female,Regular,South,Karnataka,Bengaluru,P1064,Clothing,Men,T-Shirt,Puma,1,999,20,754.49,799.2,44.71,Net Banking,Completed,Offline,2025,July,3,Monday
+ORD1273,2025-03-23,C122,Surya,54,Male,Premium,East,Odisha,Bhubaneswar,P1028,Electronics,Mobile,Smartphone,Samsung,8,999,0,628.68,7992.0,2962.56,Credit Card,Completed,Online,2025,March,1,Sunday
+ORD1274,2025-09-23,C146,Rohan,48,Female,New,South,Kerala,Kochi,P1013,Clothing,Men,T-Shirt,Puma,5,1499,20,1069.24,5996.0,649.8,Credit Card,Returned,Offline,2025,September,3,Tuesday
+ORD1275,2025-07-07,C175,Karthik,51,Female,Regular,North,Uttar Pradesh,Lucknow,P1045,Clothing,Women,Kurti,Biba,6,9999,15,8160.7,50994.9,2030.7,UPI,Cancelled,Online,2025,July,3,Monday
+ORD1276,2025-08-14,C121,Sneha,22,Female,Regular,North,Delhi,New Delhi,P1077,Clothing,Men,T-Shirt,Puma,2,999,15,792.56,1698.3,113.18,UPI,Returned,Offline,2025,August,3,Thursday
+ORD1277,2025-09-03,C126,Surya,28,Female,Regular,South,Tamil Nadu,Chennai,P1075,Home,Kitchen,Mixer Grinder,Prestige,3,799,25,562.33,1797.75,110.76,Net Banking,Completed,Online,2025,September,3,Wednesday
+ORD1278,2025-03-27,C133,Ananya,51,Female,Premium,South,Kerala,Kochi,P1010,Furniture,Table,Study Table,Nilkamal,4,9999,20,8477.48,31996.8,-1913.12,Cash,Completed,Online,2025,March,1,Thursday
+ORD1279,2025-07-30,C176,Rahul,55,Male,Premium,West,Maharashtra,Mumbai,P1058,Clothing,Men,T-Shirt,Puma,2,999,15,664.97,1698.3,368.36,UPI,Completed,Online,2025,July,3,Wednesday
+ORD1280,2025-09-25,C164,Nisha,27,Male,Regular,South,Kerala,Kochi,P1096,Groceries,Beverages,Juice,Tropicana,2,499,15,373.16,848.3,101.98,Net Banking,Cancelled,Online,2025,September,3,Thursday
+ORD1281,2025-12-14,C183,Nisha,51,Female,Regular,South,Kerala,Kochi,P1054,Groceries,Beverages,Juice,Tropicana,4,9999,15,6550.9,33996.6,7793.0,Net Banking,Completed,Offline,2025,December,4,Sunday
+ORD1282,2025-03-10,C132,Keerthi,32,Male,Regular,East,Odisha,Bhubaneswar,P1000,Furniture,Chair,Office Chair,Ikea,1,499,20,275.53,399.2,123.67,Credit Card,Completed,Offline,2025,March,1,Monday
+ORD1283,2025-07-05,C113,Rahul,45,Female,Regular,East,Assam,Guwahati,P1078,Clothing,Men,T-Shirt,Puma,5,4999,5,3369.17,23745.25,6899.4,Net Banking,Returned,Online,2025,July,3,Saturday
+ORD1284,2025-07-09,C171,Pooja,48,Female,New,West,Goa,Panaji,P1094,Clothing,Women,Kurti,Biba,3,499,25,308.85,1122.75,196.2,Credit Card,Completed,Online,2025,July,3,Wednesday
+ORD1285,2025-09-18,C151,Sanjay,53,Male,Regular,South,Tamil Nadu,Chennai,P1060,Electronics,Accessories,Headphones,Sony,7,499,0,313.83,3493.0,1296.19,Debit Card,Completed,Online,2025,September,3,Thursday
+ORD1286,2025-07-16,C151,Lavanya,59,Female,Premium,South,Tamil Nadu,Chennai,P1056,Groceries,Snacks,Biscuits,Britannia,1,999,25,828.4,749.25,-79.15,Net Banking,Completed,Online,2025,July,3,Wednesday
+ORD1287,2025-01-18,C176,Akash,51,Male,Premium,South,Karnataka,Bengaluru,P1083,Furniture,Chair,Office Chair,Ikea,1,799,0,678.39,799.0,120.61,Cash,Completed,Offline,2025,January,1,Saturday
+ORD1288,2025-07-27,C175,Vikram,51,Male,Premium,South,Tamil Nadu,Chennai,P1036,Groceries,Beverages,Juice,Tropicana,6,2499,10,1544.1,13494.6,4230.0,Credit Card,Returned,Offline,2025,July,3,Sunday
+ORD1289,2025-10-22,C100,Arjun,29,Female,Regular,South,Kerala,Kochi,P1043,Furniture,Table,Study Table,Nilkamal,2,1499,20,1190.12,2398.4,18.16,Net Banking,Completed,Offline,2025,October,4,Wednesday
+ORD1290,2025-07-13,C172,Keerthi,33,Female,New,East,Assam,Guwahati,P1075,Groceries,Snacks,Biscuits,Britannia,1,9999,0,6272.83,9999.0,3726.17,Cash,Completed,Online,2025,July,3,Sunday
+ORD1291,2025-06-11,C152,Divya,51,Male,Premium,West,Maharashtra,Mumbai,P1011,Furniture,Table,Study Table,Nilkamal,7,2499,0,1790.2,17493.0,4961.6,Credit Card,Returned,Offline,2025,June,2,Wednesday
+ORD1292,2025-07-01,C127,Surya,35,Male,New,North,Punjab,Ludhiana,P1030,Furniture,Chair,Office Chair,Ikea,4,1499,5,927.52,5696.2,1986.12,Credit Card,Cancelled,Offline,2025,July,3,Tuesday
+ORD1293,2025-03-21,C199,Priya,25,Male,Premium,East,Assam,Guwahati,P1097,Electronics,Mobile,Smartphone,Samsung,1,9999,10,7361.27,8999.1,1637.83,Cash,Cancelled,Offline,2025,March,1,Friday
+ORD1294,2025-09-09,C123,Akash,35,Female,Regular,North,Delhi,New Delhi,P1054,Groceries,Beverages,Juice,Tropicana,8,299,20,195.6,1913.6,348.8,Credit Card,Returned,Online,2025,September,3,Tuesday
+ORD1295,2025-12-24,C166,Harish,38,Male,Regular,North,Punjab,Ludhiana,P1012,Home,Kitchen,Mixer Grinder,Prestige,6,2499,20,2020.57,11995.2,-128.22,Credit Card,Cancelled,Offline,2025,December,4,Wednesday
+ORD1296,2025-05-02,C134,Keerthi,57,Female,Regular,East,Odisha,Bhubaneswar,P1053,Furniture,Chair,Office Chair,Ikea,6,2499,15,1584.09,12744.9,3240.36,Credit Card,Cancelled,Online,2025,May,2,Friday
+ORD1297,2025-10-22,C187,Sneha,24,Female,New,East,Odisha,Bhubaneswar,P1018,Furniture,Chair,Office Chair,Ikea,3,9999,0,6029.22,29997.0,11909.34,Cash,Completed,Offline,2025,October,4,Wednesday
+ORD1298,2025-09-07,C138,Arjun,53,Male,Regular,North,Delhi,New Delhi,P1032,Furniture,Chair,Office Chair,Ikea,8,499,15,385.92,3393.2,305.84,Debit Card,Completed,Offline,2025,September,3,Sunday
+ORD1299,2025-10-14,C171,Arjun,40,Male,Regular,West,Goa,Panaji,P1025,Home,Kitchen,Mixer Grinder,Prestige,3,1499,10,970.64,4047.3,1135.38,Net Banking,Returned,Offline,2025,October,4,Tuesday
+ORD1300,2025-02-10,C148,Lavanya,36,Female,Premium,North,Delhi,New Delhi,P1053,Clothing,Men,T-Shirt,Puma,7,499,0,298.7,3493.0,1402.1,Credit Card,Completed,Offline,2025,February,1,Monday
+ORD1301,2025-12-01,C137,Arjun,56,Female,Regular,East,Odisha,Bhubaneswar,P1066,Home,Kitchen,Mixer Grinder,Prestige,8,4999,5,3025.22,37992.4,13790.64,UPI,Completed,Online,2025,December,4,Monday
+ORD1302,2025-12-05,C132,Karthik,31,Male,Regular,South,Tamil Nadu,Chennai,P1070,Groceries,Snacks,Biscuits,Britannia,1,299,15,211.45,254.15,42.7,UPI,Completed,Offline,2025,December,4,Friday
+ORD1303,2025-11-13,C119,Karthik,59,Female,Regular,North,Uttar Pradesh,Lucknow,P1056,Furniture,Table,Study Table,Nilkamal,3,799,20,640.44,1917.6,-3.72,UPI,Completed,Offline,2025,November,4,Thursday
+ORD1304,2025-06-16,C160,Harish,52,Female,Regular,North,Uttar Pradesh,Lucknow,P1022,Groceries,Beverages,Juice,Tropicana,8,4999,20,3708.94,31993.6,2322.08,Net Banking,Completed,Offline,2025,June,2,Monday
+ORD1305,2025-09-04,C169,Sneha,23,Female,Regular,East,Odisha,Bhubaneswar,P1038,Electronics,Accessories,Headphones,Sony,1,299,20,237.59,239.2,1.61,Credit Card,Completed,Offline,2025,September,3,Thursday
+ORD1306,2025-08-29,C168,Aarav,49,Female,Regular,East,Odisha,Bhubaneswar,P1029,Home,Kitchen,Mixer Grinder,Prestige,1,2499,5,1683.13,2374.05,690.92,Net Banking,Returned,Offline,2025,August,3,Friday
+ORD1307,2025-05-08,C120,Rohan,42,Male,Regular,East,Assam,Guwahati,P1066,Furniture,Chair,Office Chair,Ikea,5,1499,25,1158.54,5621.25,-171.45,Debit Card,Returned,Online,2025,May,2,Thursday
+ORD1308,2025-02-05,C123,Rahul,36,Male,Premium,East,Odisha,Bhubaneswar,P1062,Home,Kitchen,Mixer Grinder,Prestige,4,2499,0,1488.52,9996.0,4041.92,Net Banking,Completed,Online,2025,February,1,Wednesday
+ORD1309,2025-02-22,C136,Arjun,26,Female,Premium,North,Delhi,New Delhi,P1001,Electronics,Accessories,Headphones,Sony,8,999,10,675.4,7192.8,1789.6,Cash,Completed,Offline,2025,February,1,Saturday
+ORD1310,2025-12-23,C104,Sanjay,23,Male,Regular,East,West Bengal,Kolkata,P1060,Groceries,Beverages,Juice,Tropicana,3,999,10,794.38,2697.3,314.16,UPI,Completed,Online,2025,December,4,Tuesday
+ORD1311,2025-07-17,C198,Harish,33,Male,Regular,South,Kerala,Kochi,P1060,Furniture,Chair,Office Chair,Ikea,7,1499,10,895.78,9443.7,3173.24,UPI,Cancelled,Online,2025,July,3,Thursday
+ORD1312,2025-05-10,C161,Meera,30,Female,New,North,Delhi,New Delhi,P1081,Furniture,Chair,Office Chair,Ikea,7,2499,0,1499.92,17493.0,6993.56,Debit Card,Cancelled,Online,2025,May,2,Saturday
+ORD1313,2025-07-22,C131,Aarav,20,Female,Premium,North,Punjab,Ludhiana,P1031,Electronics,Laptop,Laptop,HP,3,9999,0,7557.08,29997.0,7325.76,Debit Card,Completed,Online,2025,July,3,Tuesday
+ORD1314,2025-07-02,C182,Rahul,52,Male,Regular,North,Punjab,Ludhiana,P1100,Groceries,Beverages,Juice,Tropicana,6,9999,25,6078.29,44995.5,8525.76,Cash,Completed,Online,2025,July,3,Wednesday
+ORD1315,2025-05-09,C105,Keerthi,46,Female,Regular,East,West Bengal,Kolkata,P1023,Home,Kitchen,Mixer Grinder,Prestige,6,2499,25,1725.61,11245.5,891.84,Net Banking,Cancelled,Online,2025,May,2,Friday
+ORD1316,2025-02-05,C167,Rahul,46,Female,New,West,Gujarat,Ahmedabad,P1099,Electronics,Mobile,Smartphone,Samsung,7,799,0,588.0,5593.0,1477.0,Debit Card,Cancelled,Online,2025,February,1,Wednesday
+ORD1317,2025-06-14,C192,Karthik,60,Female,Regular,East,Assam,Guwahati,P1078,Electronics,Accessories,Headphones,Sony,5,2499,15,1854.94,10620.75,1346.05,UPI,Completed,Online,2025,June,2,Saturday
+ORD1318,2025-01-23,C116,Ananya,20,Male,Regular,North,Delhi,New Delhi,P1073,Electronics,Mobile,Smartphone,Samsung,7,9999,20,7371.17,55994.4,4396.21,Net Banking,Completed,Online,2025,January,1,Thursday
+ORD1319,2025-07-07,C128,Lavanya,22,Male,New,North,Uttar Pradesh,Lucknow,P1010,Groceries,Snacks,Biscuits,Britannia,8,299,10,214.5,2152.8,436.8,Cash,Completed,Online,2025,July,3,Monday
+ORD1320,2025-11-12,C134,Akash,20,Male,New,South,Tamil Nadu,Chennai,P1012,Groceries,Beverages,Juice,Tropicana,2,999,20,664.93,1598.4,268.54,Credit Card,Cancelled,Online,2025,November,4,Wednesday
+ORD1321,2025-10-19,C180,Ananya,53,Female,Premium,West,Goa,Panaji,P1089,Groceries,Snacks,Biscuits,Britannia,7,499,5,393.08,3318.35,566.79,Net Banking,Returned,Offline,2025,October,4,Sunday
+ORD1322,2025-12-03,C120,Pooja,56,Female,New,West,Goa,Panaji,P1047,Clothing,Men,T-Shirt,Puma,7,4999,25,3234.53,26244.75,3603.04,Credit Card,Cancelled,Online,2025,December,4,Wednesday
+ORD1323,2025-07-12,C198,Pooja,34,Female,New,East,Odisha,Bhubaneswar,P1092,Electronics,Mobile,Smartphone,Samsung,1,1499,20,831.78,1199.2,367.42,Credit Card,Completed,Online,2025,July,3,Saturday
+ORD1324,2025-06-03,C128,Vikram,38,Male,New,West,Goa,Panaji,P1071,Groceries,Beverages,Juice,Tropicana,3,499,0,343.37,1497.0,466.89,Credit Card,Completed,Offline,2025,June,2,Tuesday
+ORD1325,2025-07-07,C174,Sneha,32,Female,New,South,Kerala,Kochi,P1072,Clothing,Women,Kurti,Biba,4,499,25,323.06,1497.0,204.76,Cash,Completed,Offline,2025,July,3,Monday
+ORD1326,2025-12-20,C189,Surya,24,Female,Regular,East,West Bengal,Kolkata,P1098,Electronics,Mobile,Smartphone,Samsung,6,2499,15,1686.72,12744.9,2624.58,UPI,Completed,Online,2025,December,4,Saturday
+ORD1327,2025-11-21,C199,Rohan,21,Female,Regular,West,Goa,Panaji,P1019,Home,Kitchen,Mixer Grinder,Prestige,6,999,5,564.59,5694.3,2306.76,Cash,Returned,Online,2025,November,4,Friday
+ORD1328,2025-04-24,C155,Meera,43,Male,Regular,South,Karnataka,Bengaluru,P1095,Home,Kitchen,Mixer Grinder,Prestige,1,4999,10,2877.04,4499.1,1622.06,Net Banking,Returned,Online,2025,April,2,Thursday
+ORD1329,2025-03-11,C161,Pooja,30,Female,Regular,North,Uttar Pradesh,Lucknow,P1094,Home,Kitchen,Mixer Grinder,Prestige,4,999,0,629.25,3996.0,1479.0,Cash,Completed,Online,2025,March,1,Tuesday
+ORD1330,2025-02-27,C185,Nisha,45,Female,Regular,West,Gujarat,Ahmedabad,P1083,Home,Kitchen,Mixer Grinder,Prestige,1,1499,5,1268.6,1424.05,155.45,Net Banking,Returned,Online,2025,February,1,Thursday
+ORD1331,2025-08-14,C105,Sneha,30,Female,Regular,South,Tamil Nadu,Chennai,P1031,Electronics,Mobile,Smartphone,Samsung,3,1499,0,978.82,4497.0,1560.54,UPI,Completed,Offline,2025,August,3,Thursday
+ORD1332,2025-08-30,C102,Sanjay,31,Male,Regular,West,Goa,Panaji,P1079,Groceries,Snacks,Biscuits,Britannia,3,299,15,216.75,762.45,112.2,Net Banking,Completed,Offline,2025,August,3,Saturday
+ORD1333,2025-03-29,C107,Meera,30,Female,Regular,South,Tamil Nadu,Chennai,P1084,Clothing,Women,Kurti,Biba,5,2499,0,1388.75,12495.0,5551.25,Cash,Completed,Offline,2025,March,1,Saturday
+ORD1334,2025-09-18,C190,Priya,38,Female,New,South,Tamil Nadu,Chennai,P1064,Furniture,Chair,Office Chair,Ikea,8,299,0,186.64,2392.0,898.88,Net Banking,Completed,Offline,2025,September,3,Thursday
+ORD1335,2025-09-08,C150,Ananya,19,Female,Premium,West,Goa,Panaji,P1030,Furniture,Table,Study Table,Nilkamal,5,299,25,187.56,1121.25,183.45,Cash,Completed,Offline,2025,September,3,Monday
+ORD1336,2025-04-26,C119,Sanjay,43,Male,Regular,East,Assam,Guwahati,P1080,Home,Kitchen,Mixer Grinder,Prestige,4,4999,5,3608.63,18996.2,4561.68,Cash,Completed,Offline,2025,April,2,Saturday
+ORD1337,2025-08-18,C169,Rahul,31,Male,Premium,North,Delhi,New Delhi,P1088,Furniture,Table,Study Table,Nilkamal,3,4999,5,3733.6,14247.15,3046.35,Net Banking,Completed,Offline,2025,August,3,Monday
+ORD1338,2025-02-04,C171,Pooja,25,Male,Regular,North,Uttar Pradesh,Lucknow,P1097,Electronics,Mobile,Smartphone,Samsung,6,4999,15,3204.38,25494.9,6268.62,Debit Card,Completed,Online,2025,February,1,Tuesday
+ORD1339,2025-02-24,C116,Ananya,19,Female,Premium,North,Uttar Pradesh,Lucknow,P1029,Furniture,Chair,Office Chair,Ikea,1,2499,0,1890.35,2499.0,608.65,Cash,Completed,Offline,2025,February,1,Monday
+ORD1340,2025-12-31,C183,Divya,29,Female,Regular,North,Delhi,New Delhi,P1028,Furniture,Chair,Office Chair,Ikea,1,4999,0,4137.32,4999.0,861.68,Cash,Completed,Online,2025,December,4,Wednesday
+ORD1341,2025-04-15,C108,Ananya,46,Female,Premium,East,West Bengal,Kolkata,P1051,Clothing,Women,Kurti,Biba,1,4999,25,3218.7,3749.25,530.55,Net Banking,Cancelled,Online,2025,April,2,Tuesday
+ORD1342,2025-09-24,C113,Harish,47,Male,New,North,Uttar Pradesh,Lucknow,P1050,Groceries,Beverages,Juice,Tropicana,1,4999,20,3896.96,3999.2,102.24,UPI,Completed,Offline,2025,September,3,Wednesday
+ORD1343,2025-08-14,C150,Meera,36,Female,Regular,West,Goa,Panaji,P1088,Electronics,Mobile,Smartphone,Samsung,3,9999,25,6854.41,22497.75,1934.52,Net Banking,Completed,Online,2025,August,3,Thursday
+ORD1344,2025-10-27,C189,Pooja,26,Female,Regular,East,West Bengal,Kolkata,P1058,Electronics,Accessories,Headphones,Sony,4,9999,0,6249.62,39996.0,14997.52,Credit Card,Completed,Online,2025,October,4,Monday
+ORD1345,2025-02-28,C190,Harish,58,Female,Regular,East,Assam,Guwahati,P1078,Groceries,Beverages,Juice,Tropicana,3,4999,20,3320.25,11997.6,2036.85,Credit Card,Completed,Online,2025,February,1,Friday
+ORD1346,2025-03-25,C118,Ananya,21,Female,Regular,East,Odisha,Bhubaneswar,P1015,Electronics,Accessories,Headphones,Sony,3,999,0,736.03,2997.0,788.91,Debit Card,Completed,Offline,2025,March,1,Tuesday
+ORD1347,2025-09-12,C163,Pooja,18,Female,Regular,East,Odisha,Bhubaneswar,P1056,Clothing,Women,Kurti,Biba,2,299,5,243.58,568.1,80.94,Debit Card,Cancelled,Online,2025,September,3,Friday
+ORD1348,2025-01-26,C123,Rahul,21,Female,Regular,South,Kerala,Kochi,P1077,Home,Kitchen,Mixer Grinder,Prestige,5,2499,0,1411.21,12495.0,5438.95,Cash,Completed,Online,2025,January,1,Sunday
+ORD1349,2025-12-11,C136,Lavanya,60,Male,New,West,Maharashtra,Mumbai,P1098,Electronics,Laptop,Laptop,HP,5,2499,10,2047.33,11245.5,1008.85,UPI,Returned,Online,2025,December,4,Thursday
+ORD1350,2025-05-30,C160,Rahul,25,Female,Regular,East,Assam,Guwahati,P1089,Furniture,Chair,Office Chair,Ikea,4,299,0,215.7,1196.0,333.2,Net Banking,Completed,Offline,2025,May,2,Friday
+ORD1351,2025-12-19,C177,Meera,45,Female,Regular,West,Maharashtra,Mumbai,P1072,Home,Kitchen,Mixer Grinder,Prestige,8,9999,15,7923.15,67993.2,4608.0,Net Banking,Completed,Offline,2025,December,4,Friday
+ORD1352,2025-04-10,C100,Priya,19,Female,Premium,South,Kerala,Kochi,P1078,Furniture,Chair,Office Chair,Ikea,7,4999,0,3250.04,34993.0,12242.72,Net Banking,Completed,Online,2025,April,2,Thursday
+ORD1353,2025-11-24,C125,Meera,34,Male,Regular,West,Maharashtra,Mumbai,P1087,Electronics,Laptop,Laptop,HP,6,2499,15,1917.53,12744.9,1239.72,Net Banking,Completed,Online,2025,November,4,Monday
+ORD1354,2025-04-10,C142,Sanjay,48,Female,New,North,Punjab,Ludhiana,P1080,Electronics,Accessories,Headphones,Sony,8,2499,15,1962.21,16993.2,1295.52,Cash,Completed,Offline,2025,April,2,Thursday
+ORD1355,2025-10-17,C192,Sanjay,53,Male,Regular,West,Gujarat,Ahmedabad,P1019,Electronics,Laptop,Laptop,HP,5,299,10,252.68,1345.5,82.1,Net Banking,Completed,Offline,2025,October,4,Friday
+ORD1356,2025-04-06,C176,Priya,37,Female,Premium,West,Gujarat,Ahmedabad,P1063,Electronics,Laptop,Laptop,HP,4,2499,15,1996.29,8496.6,511.44,Debit Card,Completed,Offline,2025,April,2,Sunday
+ORD1357,2025-03-31,C114,Divya,20,Male,New,East,Assam,Guwahati,P1061,Electronics,Mobile,Smartphone,Samsung,3,999,10,826.26,2697.3,218.52,Net Banking,Completed,Offline,2025,March,1,Monday
+ORD1358,2025-03-15,C198,Priya,51,Male,Regular,South,Karnataka,Bengaluru,P1091,Clothing,Women,Kurti,Biba,2,299,10,248.08,538.2,42.04,Net Banking,Completed,Offline,2025,March,1,Saturday
+ORD1359,2025-08-28,C105,Priya,51,Female,Regular,West,Goa,Panaji,P1041,Furniture,Chair,Office Chair,Ikea,4,999,10,632.36,3596.4,1066.96,Debit Card,Returned,Online,2025,August,3,Thursday
+ORD1360,2025-05-20,C119,Ananya,35,Male,Regular,South,Tamil Nadu,Chennai,P1044,Groceries,Beverages,Juice,Tropicana,6,1499,5,1248.64,8544.3,1052.46,Debit Card,Cancelled,Online,2025,May,2,Tuesday
+ORD1361,2025-03-29,C109,Meera,57,Female,Regular,South,Tamil Nadu,Chennai,P1060,Electronics,Mobile,Smartphone,Samsung,1,499,15,282.5,424.15,141.65,Cash,Returned,Online,2025,March,1,Saturday
+ORD1362,2025-12-27,C176,Surya,58,Female,Premium,West,Gujarat,Ahmedabad,P1091,Furniture,Chair,Office Chair,Ikea,2,9999,20,5894.8,15998.4,4208.8,Cash,Completed,Offline,2025,December,4,Saturday
+ORD1363,2025-06-08,C187,Harish,48,Male,New,North,Uttar Pradesh,Lucknow,P1046,Furniture,Table,Study Table,Nilkamal,7,799,25,659.32,4194.75,-420.49,Debit Card,Completed,Offline,2025,June,2,Sunday
+ORD1364,2025-09-07,C103,Karthik,48,Male,Regular,East,West Bengal,Kolkata,P1098,Furniture,Table,Study Table,Nilkamal,6,799,20,464.12,3835.2,1050.48,UPI,Completed,Online,2025,September,3,Sunday
+ORD1365,2025-06-04,C168,Harish,43,Female,Regular,North,Uttar Pradesh,Lucknow,P1061,Electronics,Accessories,Headphones,Sony,7,499,10,305.62,3143.7,1004.36,Net Banking,Returned,Offline,2025,June,2,Wednesday
+ORD1366,2025-10-18,C143,Pooja,33,Male,Premium,South,Kerala,Kochi,P1062,Home,Kitchen,Mixer Grinder,Prestige,2,9999,10,7164.55,17998.2,3669.1,Cash,Completed,Offline,2025,October,4,Saturday
+ORD1367,2025-07-27,C108,Lavanya,24,Female,Regular,South,Tamil Nadu,Chennai,P1017,Furniture,Chair,Office Chair,Ikea,1,799,25,475.22,599.25,124.03,Net Banking,Completed,Offline,2025,July,3,Sunday
+ORD1368,2025-11-12,C173,Harish,30,Male,Premium,West,Gujarat,Ahmedabad,P1086,Home,Kitchen,Mixer Grinder,Prestige,5,4999,25,4223.03,18746.25,-2368.9,Debit Card,Completed,Online,2025,November,4,Wednesday
+ORD1369,2025-11-10,C165,Rohan,26,Female,Regular,South,Tamil Nadu,Chennai,P1045,Groceries,Beverages,Juice,Tropicana,2,1499,0,930.24,2998.0,1137.52,Net Banking,Returned,Offline,2025,November,4,Monday
+ORD1370,2025-12-31,C148,Rohan,42,Female,Regular,North,Punjab,Ludhiana,P1024,Electronics,Accessories,Headphones,Sony,7,2499,15,1490.1,14869.05,4438.35,Credit Card,Completed,Online,2025,December,4,Wednesday
+ORD1371,2025-02-06,C182,Aarav,27,Female,Premium,North,Delhi,New Delhi,P1082,Electronics,Accessories,Headphones,Sony,7,9999,25,7312.56,52494.75,1306.83,Cash,Cancelled,Online,2025,February,1,Thursday
+ORD1372,2025-08-21,C165,Nisha,53,Female,Regular,North,Delhi,New Delhi,P1077,Clothing,Women,Kurti,Biba,1,9999,25,6209.63,7499.25,1289.62,Net Banking,Completed,Offline,2025,August,3,Thursday
+ORD1373,2025-10-07,C173,Divya,20,Male,Premium,West,Maharashtra,Mumbai,P1061,Home,Kitchen,Mixer Grinder,Prestige,2,799,25,614.74,1198.5,-30.98,Debit Card,Returned,Online,2025,October,4,Tuesday
+ORD1374,2025-09-25,C178,Karthik,33,Female,Premium,South,Kerala,Kochi,P1074,Groceries,Beverages,Juice,Tropicana,5,299,10,212.44,1345.5,283.3,UPI,Returned,Offline,2025,September,3,Thursday
+ORD1375,2025-09-20,C160,Surya,39,Female,Regular,West,Gujarat,Ahmedabad,P1004,Electronics,Accessories,Headphones,Sony,5,1499,0,1107.45,7495.0,1957.75,Net Banking,Completed,Online,2025,September,3,Saturday
+ORD1376,2025-12-03,C137,Lavanya,19,Female,Regular,North,Uttar Pradesh,Lucknow,P1100,Electronics,Laptop,Laptop,HP,5,1499,5,1101.37,7120.25,1613.4,Debit Card,Completed,Online,2025,December,4,Wednesday
+ORD1377,2025-02-27,C177,Ananya,55,Male,Premium,West,Maharashtra,Mumbai,P1100,Furniture,Table,Study Table,Nilkamal,4,9999,5,7897.33,37996.2,6406.88,UPI,Completed,Online,2025,February,1,Thursday
+ORD1378,2025-03-16,C176,Rahul,49,Female,New,North,Uttar Pradesh,Lucknow,P1092,Groceries,Snacks,Biscuits,Britannia,3,999,20,769.54,2397.6,88.98,Debit Card,Completed,Offline,2025,March,1,Sunday
+ORD1379,2025-03-01,C106,Ananya,47,Female,Regular,East,Assam,Guwahati,P1029,Groceries,Beverages,Juice,Tropicana,7,4999,15,3143.31,29744.05,7740.88,Net Banking,Returned,Online,2025,March,1,Saturday
+ORD1380,2025-05-28,C157,Rohan,38,Male,Regular,West,Gujarat,Ahmedabad,P1083,Home,Kitchen,Mixer Grinder,Prestige,5,2499,10,1574.69,11245.5,3372.05,UPI,Completed,Offline,2025,May,2,Wednesday
+ORD1381,2025-08-25,C198,Sneha,55,Male,Regular,North,Punjab,Ludhiana,P1001,Groceries,Beverages,Juice,Tropicana,1,499,0,336.01,499.0,162.99,Net Banking,Completed,Offline,2025,August,3,Monday
+ORD1382,2025-06-29,C128,Meera,34,Male,Regular,South,Tamil Nadu,Chennai,P1084,Home,Kitchen,Mixer Grinder,Prestige,4,499,25,417.83,1497.0,-174.32,UPI,Cancelled,Online,2025,June,2,Sunday
+ORD1383,2025-07-12,C184,Surya,29,Male,Premium,West,Gujarat,Ahmedabad,P1084,Groceries,Snacks,Biscuits,Britannia,2,9999,10,7807.3,17998.2,2383.6,Debit Card,Completed,Online,2025,July,3,Saturday
+ORD1384,2025-02-07,C135,Diya,42,Female,Regular,South,Karnataka,Bengaluru,P1022,Furniture,Table,Study Table,Nilkamal,8,499,15,421.07,3393.2,24.64,Credit Card,Cancelled,Offline,2025,February,1,Friday
+ORD1385,2025-04-02,C182,Keerthi,24,Male,Regular,East,West Bengal,Kolkata,P1082,Home,Kitchen,Mixer Grinder,Prestige,2,9999,25,6276.36,14998.5,2445.78,UPI,Completed,Online,2025,April,2,Wednesday
+ORD1386,2025-10-20,C193,Arjun,46,Male,New,North,Uttar Pradesh,Lucknow,P1004,Electronics,Mobile,Smartphone,Samsung,7,1499,5,1139.26,9968.35,1993.53,Cash,Cancelled,Online,2025,October,4,Monday
+ORD1387,2025-09-21,C190,Keerthi,48,Female,Regular,South,Kerala,Kochi,P1000,Furniture,Chair,Office Chair,Ikea,7,9999,0,7201.01,69993.0,19585.93,Debit Card,Completed,Offline,2025,September,3,Sunday
+ORD1388,2025-07-25,C107,Karthik,41,Female,Regular,East,Odisha,Bhubaneswar,P1022,Furniture,Chair,Office Chair,Ikea,1,4999,25,3035.9,3749.25,713.35,Cash,Completed,Offline,2025,July,3,Friday
+ORD1389,2025-09-07,C110,Harish,30,Male,Regular,South,Kerala,Kochi,P1030,Home,Kitchen,Mixer Grinder,Prestige,8,4999,0,3938.32,39992.0,8485.44,Debit Card,Returned,Offline,2025,September,3,Sunday
+ORD1390,2025-01-09,C104,Sanjay,21,Female,New,South,Karnataka,Bengaluru,P1027,Electronics,Laptop,Laptop,HP,8,799,25,578.32,4794.0,167.44,UPI,Completed,Online,2025,January,1,Thursday
+ORD1391,2025-09-08,C183,Aarav,48,Male,Regular,North,Delhi,New Delhi,P1080,Electronics,Accessories,Headphones,Sony,1,1499,0,1029.6,1499.0,469.4,Credit Card,Cancelled,Online,2025,September,3,Monday
+ORD1392,2025-02-24,C114,Keerthi,56,Male,Regular,North,Punjab,Ludhiana,P1094,Clothing,Men,T-Shirt,Puma,7,2499,0,2106.05,17493.0,2750.65,Net Banking,Cancelled,Online,2025,February,1,Monday
+ORD1393,2025-06-14,C127,Diya,55,Male,Regular,South,Karnataka,Bengaluru,P1096,Electronics,Accessories,Headphones,Sony,7,799,25,528.12,4194.75,497.91,Credit Card,Returned,Online,2025,June,2,Saturday
+ORD1394,2025-10-25,C105,Rahul,24,Female,New,South,Karnataka,Bengaluru,P1000,Electronics,Laptop,Laptop,HP,1,799,0,608.86,799.0,190.14,Net Banking,Completed,Offline,2025,October,4,Saturday
+ORD1395,2025-12-22,C198,Keerthi,26,Male,Regular,West,Goa,Panaji,P1052,Groceries,Snacks,Biscuits,Britannia,4,799,20,605.24,2556.8,135.84,Net Banking,Completed,Offline,2025,December,4,Monday
+ORD1396,2025-11-10,C111,Meera,40,Female,Regular,North,Delhi,New Delhi,P1067,Electronics,Laptop,Laptop,HP,2,2499,20,1754.95,3998.4,488.5,Cash,Completed,Offline,2025,November,4,Monday
+ORD1397,2025-01-28,C124,Priya,27,Female,Regular,North,Uttar Pradesh,Lucknow,P1006,Electronics,Mobile,Smartphone,Samsung,6,1499,5,1019.92,8544.3,2424.78,Debit Card,Cancelled,Offline,2025,January,1,Tuesday
+ORD1398,2025-01-23,C113,Diya,52,Male,Regular,South,Karnataka,Bengaluru,P1014,Groceries,Beverages,Juice,Tropicana,2,999,25,682.76,1498.5,132.98,Net Banking,Completed,Offline,2025,January,1,Thursday
+ORD1399,2025-04-12,C195,Sanjay,32,Male,Regular,South,Tamil Nadu,Chennai,P1025,Clothing,Women,Kurti,Biba,7,999,0,690.61,6993.0,2158.73,Cash,Completed,Offline,2025,April,2,Saturday
+ORD1400,2025-03-16,C127,Lavanya,47,Male,Regular,North,Punjab,Ludhiana,P1080,Furniture,Chair,Office Chair,Ikea,6,1499,5,975.5,8544.3,2691.3,UPI,Cancelled,Online,2025,March,1,Sunday
+ORD1401,2025-05-24,C117,Priya,47,Female,Regular,West,Maharashtra,Mumbai,P1077,Furniture,Table,Study Table,Nilkamal,3,799,20,671.99,1917.6,-98.37,Credit Card,Completed,Offline,2025,May,2,Saturday
+ORD1402,2025-09-25,C162,Vikram,55,Female,New,West,Maharashtra,Mumbai,P1094,Clothing,Women,Kurti,Biba,4,999,10,679.59,3596.4,878.04,Credit Card,Cancelled,Online,2025,September,3,Thursday
+ORD1403,2025-10-21,C100,Nisha,20,Male,New,South,Karnataka,Bengaluru,P1050,Groceries,Beverages,Juice,Tropicana,8,499,15,348.59,3393.2,604.48,UPI,Cancelled,Online,2025,October,4,Tuesday
+ORD1404,2025-12-21,C193,Nisha,31,Male,Regular,North,Uttar Pradesh,Lucknow,P1002,Electronics,Laptop,Laptop,HP,8,1499,5,1140.73,11392.4,2266.56,Net Banking,Cancelled,Online,2025,December,4,Sunday
+ORD1405,2025-08-21,C159,Rahul,43,Male,New,West,Goa,Panaji,P1090,Groceries,Snacks,Biscuits,Britannia,1,499,15,408.2,424.15,15.95,Debit Card,Cancelled,Online,2025,August,3,Thursday
+ORD1406,2025-06-01,C154,Arjun,57,Male,New,South,Kerala,Kochi,P1094,Clothing,Men,T-Shirt,Puma,1,2499,0,1457.64,2499.0,1041.36,Debit Card,Returned,Online,2025,June,2,Sunday
+ORD1407,2025-07-07,C146,Ananya,59,Male,Premium,North,Delhi,New Delhi,P1030,Clothing,Men,T-Shirt,Puma,2,9999,25,8316.61,14998.5,-1634.72,Net Banking,Completed,Online,2025,July,3,Monday
+ORD1408,2025-06-14,C145,Arjun,50,Female,Regular,South,Karnataka,Bengaluru,P1057,Clothing,Men,T-Shirt,Puma,8,499,15,380.71,3393.2,347.52,Net Banking,Completed,Offline,2025,June,2,Saturday
+ORD1409,2025-11-14,C147,Karthik,30,Female,Regular,East,West Bengal,Kolkata,P1009,Furniture,Table,Study Table,Nilkamal,2,799,10,466.3,1438.2,505.6,Credit Card,Returned,Online,2025,November,4,Friday
+ORD1410,2025-04-15,C166,Aarav,36,Female,New,North,Punjab,Ludhiana,P1053,Clothing,Men,T-Shirt,Puma,8,299,10,181.41,2152.8,701.52,UPI,Completed,Offline,2025,April,2,Tuesday
+ORD1411,2025-07-30,C174,Sanjay,59,Female,Regular,East,Odisha,Bhubaneswar,P1072,Furniture,Table,Study Table,Nilkamal,3,1499,5,1179.38,4272.15,734.01,Credit Card,Returned,Offline,2025,July,3,Wednesday
+ORD1412,2025-05-28,C198,Diya,27,Female,Regular,North,Uttar Pradesh,Lucknow,P1091,Electronics,Accessories,Headphones,Sony,5,799,5,640.64,3795.25,592.05,Credit Card,Completed,Online,2025,May,2,Wednesday
+ORD1413,2025-03-01,C105,Sanjay,54,Male,Regular,West,Maharashtra,Mumbai,P1071,Furniture,Chair,Office Chair,Ikea,1,2499,10,1485.36,2249.1,763.74,Cash,Cancelled,Online,2025,March,1,Saturday
+ORD1414,2025-10-01,C138,Priya,19,Female,New,North,Punjab,Ludhiana,P1019,Clothing,Men,T-Shirt,Puma,1,2499,25,1903.33,1874.25,-29.08,Cash,Completed,Online,2025,October,4,Wednesday
+ORD1415,2025-10-17,C193,Harish,39,Male,Premium,South,Tamil Nadu,Chennai,P1014,Groceries,Beverages,Juice,Tropicana,5,299,15,219.84,1270.75,171.55,Credit Card,Returned,Offline,2025,October,4,Friday
+ORD1416,2025-02-17,C141,Diya,56,Male,Premium,North,Punjab,Ludhiana,P1002,Furniture,Chair,Office Chair,Ikea,2,9999,25,7513.92,14998.5,-29.34,UPI,Cancelled,Offline,2025,February,1,Monday
+ORD1417,2025-04-10,C162,Sanjay,56,Male,New,West,Gujarat,Ahmedabad,P1091,Electronics,Accessories,Headphones,Sony,7,2499,15,1653.96,14869.05,3291.33,Debit Card,Completed,Offline,2025,April,2,Thursday
+ORD1418,2025-06-07,C157,Pooja,23,Male,Premium,East,Assam,Guwahati,P1056,Clothing,Women,Kurti,Biba,5,799,25,672.05,2996.25,-364.0,Cash,Returned,Online,2025,June,2,Saturday
+ORD1419,2025-10-28,C176,Karthik,27,Male,Regular,West,Maharashtra,Mumbai,P1096,Home,Kitchen,Mixer Grinder,Prestige,7,499,0,335.75,3493.0,1142.75,Debit Card,Returned,Online,2025,October,4,Tuesday
+ORD1420,2025-10-12,C159,Surya,26,Male,Regular,East,Odisha,Bhubaneswar,P1062,Groceries,Beverages,Juice,Tropicana,1,1499,20,961.12,1199.2,238.08,Net Banking,Returned,Online,2025,October,4,Sunday
+ORD1421,2025-01-14,C100,Rahul,34,Female,New,East,West Bengal,Kolkata,P1053,Furniture,Table,Study Table,Nilkamal,3,9999,25,7433.61,22497.75,196.92,UPI,Completed,Offline,2025,January,1,Tuesday
+ORD1422,2025-09-10,C108,Lavanya,41,Female,Premium,West,Goa,Panaji,P1088,Groceries,Snacks,Biscuits,Britannia,2,2499,20,1923.95,3998.4,150.5,UPI,Completed,Online,2025,September,3,Wednesday
+ORD1423,2025-10-25,C107,Rahul,38,Female,New,North,Punjab,Ludhiana,P1006,Electronics,Accessories,Headphones,Sony,5,2499,15,1851.44,10620.75,1363.55,Debit Card,Completed,Offline,2025,October,4,Saturday
+ORD1424,2025-05-30,C167,Karthik,50,Male,New,North,Delhi,New Delhi,P1096,Home,Kitchen,Mixer Grinder,Prestige,3,2499,10,1994.32,6747.3,764.34,Debit Card,Completed,Offline,2025,May,2,Friday
+ORD1425,2025-02-19,C168,Surya,40,Male,Regular,West,Gujarat,Ahmedabad,P1052,Groceries,Snacks,Biscuits,Britannia,6,799,0,491.67,4794.0,1843.98,Net Banking,Completed,Online,2025,February,1,Wednesday
+ORD1426,2025-10-14,C178,Akash,52,Male,Regular,South,Tamil Nadu,Chennai,P1002,Electronics,Accessories,Headphones,Sony,8,2499,10,1892.53,17992.8,2852.56,Credit Card,Returned,Offline,2025,October,4,Tuesday
+ORD1427,2025-03-30,C190,Meera,19,Male,Regular,North,Uttar Pradesh,Lucknow,P1039,Furniture,Chair,Office Chair,Ikea,3,999,5,843.49,2847.15,316.68,Cash,Completed,Online,2025,March,1,Sunday
+ORD1428,2025-01-10,C199,Keerthi,45,Male,Regular,South,Kerala,Kochi,P1075,Groceries,Beverages,Juice,Tropicana,1,9999,0,8224.77,9999.0,1774.23,UPI,Completed,Offline,2025,January,1,Friday
+ORD1429,2025-12-08,C101,Priya,25,Male,Premium,North,Delhi,New Delhi,P1003,Clothing,Men,T-Shirt,Puma,2,799,25,665.21,1198.5,-131.92,Net Banking,Completed,Offline,2025,December,4,Monday
+ORD1430,2025-03-24,C164,Lavanya,33,Male,Regular,South,Kerala,Kochi,P1091,Furniture,Chair,Office Chair,Ikea,4,1499,5,1229.93,5696.2,776.48,Net Banking,Completed,Online,2025,March,1,Monday
+ORD1431,2025-04-20,C164,Keerthi,41,Male,Regular,South,Tamil Nadu,Chennai,P1048,Clothing,Men,T-Shirt,Puma,7,999,20,617.65,5594.4,1270.85,UPI,Completed,Online,2025,April,2,Sunday
+ORD1432,2025-08-27,C114,Akash,26,Female,New,West,Goa,Panaji,P1010,Electronics,Mobile,Smartphone,Samsung,6,9999,0,6653.68,59994.0,20071.92,Cash,Cancelled,Offline,2025,August,3,Wednesday
+ORD1433,2025-12-18,C156,Sneha,53,Female,Regular,East,West Bengal,Kolkata,P1060,Electronics,Laptop,Laptop,HP,6,799,0,678.84,4794.0,720.96,Cash,Completed,Offline,2025,December,4,Thursday
+ORD1434,2025-08-13,C166,Karthik,25,Male,Regular,South,Kerala,Kochi,P1008,Electronics,Accessories,Headphones,Sony,6,999,10,609.47,5394.6,1737.78,Cash,Completed,Online,2025,August,3,Wednesday
+ORD1435,2025-08-06,C192,Keerthi,35,Female,New,East,Odisha,Bhubaneswar,P1085,Groceries,Snacks,Biscuits,Britannia,7,9999,20,6336.04,55994.4,11642.12,Cash,Completed,Online,2025,August,3,Wednesday
+ORD1436,2025-05-09,C162,Keerthi,32,Male,Regular,South,Tamil Nadu,Chennai,P1086,Groceries,Snacks,Biscuits,Britannia,1,799,15,584.37,679.15,94.78,Debit Card,Completed,Offline,2025,May,2,Friday
+ORD1437,2025-11-15,C179,Priya,22,Female,New,North,Punjab,Ludhiana,P1062,Groceries,Snacks,Biscuits,Britannia,5,2499,20,1784.25,9996.0,1074.75,UPI,Returned,Online,2025,November,4,Saturday
+ORD1438,2025-07-16,C157,Sanjay,42,Female,Regular,South,Tamil Nadu,Chennai,P1084,Groceries,Beverages,Juice,Tropicana,5,799,15,542.68,3395.75,682.35,Debit Card,Returned,Offline,2025,July,3,Wednesday
+ORD1439,2025-02-26,C172,Keerthi,60,Female,Regular,North,Uttar Pradesh,Lucknow,P1050,Electronics,Mobile,Smartphone,Samsung,5,9999,20,8411.77,39996.0,-2062.85,Net Banking,Completed,Offline,2025,February,1,Wednesday
+ORD1440,2025-06-14,C107,Aarav,55,Male,Regular,West,Gujarat,Ahmedabad,P1003,Home,Kitchen,Mixer Grinder,Prestige,6,4999,0,3391.54,29994.0,9644.76,Debit Card,Returned,Offline,2025,June,2,Saturday
+ORD1441,2025-01-29,C184,Sneha,33,Male,Premium,South,Kerala,Kochi,P1039,Electronics,Laptop,Laptop,HP,2,2499,5,1389.23,4748.1,1969.64,Debit Card,Completed,Offline,2025,January,1,Wednesday
+ORD1442,2025-12-03,C154,Surya,50,Female,Regular,East,Assam,Guwahati,P1040,Electronics,Mobile,Smartphone,Samsung,7,4999,10,3608.09,31493.7,6237.07,Cash,Completed,Online,2025,December,4,Wednesday
+ORD1443,2025-06-22,C163,Akash,60,Female,Regular,West,Gujarat,Ahmedabad,P1025,Clothing,Women,Kurti,Biba,8,499,20,306.5,3193.6,741.6,Debit Card,Completed,Offline,2025,June,2,Sunday
+ORD1444,2025-10-21,C151,Sneha,57,Male,Premium,South,Kerala,Kochi,P1034,Clothing,Men,T-Shirt,Puma,2,9999,15,6128.6,16998.3,4741.1,UPI,Completed,Offline,2025,October,4,Tuesday
+ORD1445,2025-08-10,C184,Pooja,38,Male,Regular,West,Goa,Panaji,P1058,Groceries,Beverages,Juice,Tropicana,3,299,25,227.54,672.75,-9.87,Credit Card,Cancelled,Offline,2025,August,3,Sunday
+ORD1446,2025-04-20,C184,Harish,35,Female,New,South,Kerala,Kochi,P1046,Furniture,Chair,Office Chair,Ikea,8,799,5,475.52,6072.4,2268.24,Debit Card,Returned,Offline,2025,April,2,Sunday
+ORD1447,2025-06-13,C108,Vikram,44,Female,New,North,Punjab,Ludhiana,P1030,Home,Kitchen,Mixer Grinder,Prestige,7,999,0,594.39,6993.0,2832.27,UPI,Completed,Offline,2025,June,2,Friday
+ORD1448,2025-08-26,C162,Pooja,45,Female,Premium,South,Tamil Nadu,Chennai,P1034,Electronics,Accessories,Headphones,Sony,3,299,10,235.28,807.3,101.46,Debit Card,Cancelled,Online,2025,August,3,Tuesday
+ORD1449,2025-11-26,C105,Keerthi,19,Male,New,South,Karnataka,Bengaluru,P1038,Home,Kitchen,Mixer Grinder,Prestige,2,4999,10,3756.76,8998.2,1484.68,UPI,Returned,Online,2025,November,4,Wednesday
+ORD1450,2025-05-01,C114,Surya,50,Male,Regular,West,Gujarat,Ahmedabad,P1030,Electronics,Laptop,Laptop,HP,2,2499,10,1998.45,4498.2,501.3,Cash,Completed,Offline,2025,May,2,Thursday
+ORD1451,2025-04-22,C118,Priya,29,Male,New,East,Odisha,Bhubaneswar,P1075,Furniture,Table,Study Table,Nilkamal,1,9999,20,6623.45,7999.2,1375.75,UPI,Completed,Offline,2025,April,2,Tuesday
+ORD1452,2025-09-01,C187,Sneha,35,Male,Regular,West,Gujarat,Ahmedabad,P1082,Electronics,Mobile,Smartphone,Samsung,1,299,25,246.75,224.25,-22.5,Credit Card,Completed,Offline,2025,September,3,Monday
+ORD1453,2025-06-08,C181,Divya,25,Male,New,East,West Bengal,Kolkata,P1032,Clothing,Women,Kurti,Biba,5,499,5,318.97,2370.25,775.4,Credit Card,Returned,Offline,2025,June,2,Sunday
+ORD1454,2025-11-26,C152,Diya,35,Male,New,East,Odisha,Bhubaneswar,P1042,Clothing,Women,Kurti,Biba,7,499,5,379.01,3318.35,665.28,Net Banking,Completed,Offline,2025,November,4,Wednesday
+ORD1455,2025-08-04,C177,Pooja,38,Female,Premium,South,Kerala,Kochi,P1080,Electronics,Accessories,Headphones,Sony,8,799,0,535.49,6392.0,2108.08,Debit Card,Completed,Online,2025,August,3,Monday
+ORD1456,2025-02-26,C120,Sneha,51,Male,New,East,Odisha,Bhubaneswar,P1061,Groceries,Snacks,Biscuits,Britannia,3,1499,5,1133.6,4272.15,871.35,Debit Card,Completed,Online,2025,February,1,Wednesday
+ORD1457,2025-02-13,C153,Divya,29,Female,New,North,Delhi,New Delhi,P1071,Electronics,Mobile,Smartphone,Samsung,4,499,15,304.13,1696.6,480.08,Credit Card,Completed,Offline,2025,February,1,Thursday
+ORD1458,2025-11-13,C154,Lavanya,34,Male,Regular,West,Maharashtra,Mumbai,P1015,Home,Kitchen,Mixer Grinder,Prestige,1,4999,15,3990.09,4249.15,259.06,Cash,Completed,Online,2025,November,4,Thursday
+ORD1459,2025-04-15,C124,Arjun,36,Female,Regular,East,West Bengal,Kolkata,P1027,Home,Kitchen,Mixer Grinder,Prestige,5,999,15,603.51,4245.75,1228.2,Credit Card,Completed,Offline,2025,April,2,Tuesday
+ORD1460,2025-05-15,C130,Lavanya,46,Male,Regular,East,West Bengal,Kolkata,P1060,Electronics,Mobile,Smartphone,Samsung,3,2499,25,1672.5,5622.75,605.25,Credit Card,Returned,Offline,2025,May,2,Thursday
+ORD1461,2025-11-02,C132,Karthik,24,Male,Regular,North,Punjab,Ludhiana,P1077,Clothing,Men,T-Shirt,Puma,1,299,10,209.71,269.1,59.39,Cash,Completed,Offline,2025,November,4,Sunday
+ORD1462,2025-12-10,C147,Rahul,53,Male,Premium,West,Maharashtra,Mumbai,P1063,Groceries,Beverages,Juice,Tropicana,6,9999,5,5768.37,56994.3,22384.08,Net Banking,Returned,Online,2025,December,4,Wednesday
+ORD1463,2025-05-14,C114,Sanjay,20,Male,Regular,West,Goa,Panaji,P1055,Clothing,Men,T-Shirt,Puma,5,1499,20,1197.52,5996.0,8.4,Debit Card,Cancelled,Offline,2025,May,2,Wednesday
+ORD1464,2025-08-12,C121,Sanjay,49,Male,Premium,East,West Bengal,Kolkata,P1019,Furniture,Chair,Office Chair,Ikea,1,999,5,560.2,949.05,388.85,Debit Card,Completed,Offline,2025,August,3,Tuesday
+ORD1465,2025-08-12,C114,Keerthi,20,Female,Regular,East,Odisha,Bhubaneswar,P1014,Groceries,Snacks,Biscuits,Britannia,3,499,10,288.46,1347.3,481.92,Debit Card,Completed,Online,2025,August,3,Tuesday
+ORD1466,2025-09-18,C134,Surya,60,Male,Premium,South,Kerala,Kochi,P1023,Home,Kitchen,Mixer Grinder,Prestige,7,499,5,389.46,3318.35,592.13,UPI,Completed,Online,2025,September,3,Thursday
+ORD1467,2025-05-26,C187,Priya,43,Female,Premium,South,Karnataka,Bengaluru,P1003,Electronics,Accessories,Headphones,Sony,2,9999,25,7477.87,14998.5,42.76,Cash,Completed,Online,2025,May,2,Monday
+ORD1468,2025-06-18,C105,Lavanya,46,Female,New,North,Delhi,New Delhi,P1082,Electronics,Mobile,Smartphone,Samsung,5,2499,0,1932.08,12495.0,2834.6,Net Banking,Cancelled,Offline,2025,June,2,Wednesday
+ORD1469,2025-02-17,C151,Arjun,29,Male,New,East,West Bengal,Kolkata,P1026,Electronics,Mobile,Smartphone,Samsung,3,4999,15,3176.77,12747.45,3217.14,Credit Card,Completed,Offline,2025,February,1,Monday
+ORD1470,2025-09-09,C155,Meera,56,Male,Regular,South,Karnataka,Bengaluru,P1025,Groceries,Beverages,Juice,Tropicana,8,9999,15,6928.63,67993.2,12564.16,Net Banking,Cancelled,Offline,2025,September,3,Tuesday
+ORD1471,2025-02-16,C196,Nisha,41,Male,Regular,East,West Bengal,Kolkata,P1065,Electronics,Mobile,Smartphone,Samsung,6,9999,25,6172.07,44995.5,7963.08,Credit Card,Returned,Online,2025,February,1,Sunday
+ORD1472,2025-05-29,C159,Nisha,23,Female,Regular,North,Uttar Pradesh,Lucknow,P1031,Furniture,Table,Study Table,Nilkamal,7,1499,20,845.91,8394.4,2473.03,UPI,Completed,Online,2025,May,2,Thursday
+ORD1473,2025-09-19,C154,Nisha,24,Female,Premium,West,Gujarat,Ahmedabad,P1074,Furniture,Table,Study Table,Nilkamal,2,299,0,230.87,598.0,136.26,Cash,Completed,Online,2025,September,3,Friday
+ORD1474,2025-07-21,C105,Karthik,44,Female,Regular,East,Assam,Guwahati,P1079,Groceries,Snacks,Biscuits,Britannia,5,2499,5,1532.69,11870.25,4206.8,UPI,Cancelled,Offline,2025,July,3,Monday
+ORD1475,2025-12-11,C113,Nisha,52,Male,Regular,South,Tamil Nadu,Chennai,P1083,Electronics,Accessories,Headphones,Sony,8,9999,25,6714.6,59994.0,6277.2,Net Banking,Returned,Offline,2025,December,4,Thursday
+ORD1476,2025-11-13,C178,Divya,43,Female,Regular,North,Delhi,New Delhi,P1014,Furniture,Chair,Office Chair,Ikea,1,999,0,612.16,999.0,386.84,Credit Card,Completed,Offline,2025,November,4,Thursday
+ORD1477,2025-11-17,C168,Vikram,23,Female,New,North,Punjab,Ludhiana,P1002,Clothing,Women,Kurti,Biba,2,799,5,616.54,1518.1,285.02,Cash,Returned,Offline,2025,November,4,Monday
+ORD1478,2025-01-11,C157,Surya,33,Male,Regular,East,West Bengal,Kolkata,P1001,Clothing,Men,T-Shirt,Puma,2,4999,15,4022.12,8498.3,454.06,Net Banking,Cancelled,Offline,2025,January,1,Saturday
+ORD1479,2025-01-19,C162,Rohan,49,Female,Regular,South,Kerala,Kochi,P1054,Electronics,Mobile,Smartphone,Samsung,6,499,10,408.11,2694.6,245.94,Cash,Returned,Online,2025,January,1,Sunday
+ORD1480,2025-09-11,C179,Divya,46,Female,Regular,West,Goa,Panaji,P1060,Furniture,Chair,Office Chair,Ikea,6,9999,5,7022.21,56994.3,14861.04,Net Banking,Completed,Offline,2025,September,3,Thursday
+ORD1481,2025-03-09,C137,Rohan,44,Female,New,North,Uttar Pradesh,Lucknow,P1036,Furniture,Chair,Office Chair,Ikea,2,9999,5,6019.27,18998.1,6959.56,Credit Card,Cancelled,Offline,2025,March,1,Sunday
+ORD1482,2025-02-21,C153,Keerthi,37,Male,Regular,South,Tamil Nadu,Chennai,P1033,Clothing,Men,T-Shirt,Puma,6,799,5,637.91,4554.3,726.84,Net Banking,Completed,Online,2025,February,1,Friday
+ORD1483,2025-06-22,C155,Priya,57,Male,Regular,North,Punjab,Ludhiana,P1043,Furniture,Table,Study Table,Nilkamal,6,299,20,188.44,1435.2,304.56,Credit Card,Cancelled,Online,2025,June,2,Sunday
+ORD1484,2025-12-28,C106,Harish,47,Male,New,South,Kerala,Kochi,P1064,Electronics,Mobile,Smartphone,Samsung,2,799,25,467.75,1198.5,263.0,Credit Card,Completed,Online,2025,December,4,Sunday
+ORD1485,2025-05-30,C190,Harish,50,Female,Premium,South,Tamil Nadu,Chennai,P1042,Clothing,Men,T-Shirt,Puma,3,499,5,340.18,1422.15,401.61,Cash,Completed,Online,2025,May,2,Friday
+ORD1486,2025-08-31,C143,Meera,50,Male,Regular,West,Goa,Panaji,P1046,Clothing,Women,Kurti,Biba,4,799,20,540.54,2556.8,394.64,Credit Card,Completed,Offline,2025,August,3,Sunday
+ORD1487,2025-07-31,C152,Harish,51,Female,New,East,West Bengal,Kolkata,P1091,Electronics,Mobile,Smartphone,Samsung,2,499,10,321.58,898.2,255.04,Credit Card,Returned,Online,2025,July,3,Thursday
+ORD1488,2025-07-21,C197,Diya,60,Male,New,South,Kerala,Kochi,P1037,Groceries,Beverages,Juice,Tropicana,7,4999,25,3800.43,26244.75,-358.26,Debit Card,Completed,Offline,2025,July,3,Monday
+ORD1489,2025-01-05,C135,Akash,57,Male,Premium,East,Assam,Guwahati,P1069,Furniture,Chair,Office Chair,Ikea,8,2499,25,1677.71,14994.0,1572.32,Credit Card,Completed,Online,2025,January,1,Sunday
+ORD1490,2025-01-19,C168,Sanjay,42,Male,Regular,West,Maharashtra,Mumbai,P1065,Electronics,Laptop,Laptop,HP,5,2499,25,1494.42,9371.25,1899.15,UPI,Cancelled,Offline,2025,January,1,Sunday
+ORD1491,2025-05-04,C199,Meera,45,Male,Premium,West,Gujarat,Ahmedabad,P1045,Groceries,Beverages,Juice,Tropicana,2,299,25,248.89,448.5,-49.28,Cash,Completed,Online,2025,May,2,Sunday
+ORD1492,2025-08-21,C143,Sneha,55,Male,Regular,West,Goa,Panaji,P1086,Home,Kitchen,Mixer Grinder,Prestige,3,4999,20,3855.5,11997.6,431.1,UPI,Completed,Online,2025,August,3,Thursday
+ORD1493,2025-07-04,C158,Priya,27,Female,New,South,Tamil Nadu,Chennai,P1054,Electronics,Mobile,Smartphone,Samsung,3,9999,5,6837.81,28497.15,7983.72,Debit Card,Cancelled,Offline,2025,July,3,Friday
+ORD1494,2025-10-29,C171,Akash,43,Female,Premium,East,Odisha,Bhubaneswar,P1093,Groceries,Snacks,Biscuits,Britannia,7,799,5,560.69,5313.35,1388.52,Cash,Returned,Online,2025,October,4,Wednesday
+ORD1495,2025-12-27,C165,Akash,25,Male,Regular,South,Kerala,Kochi,P1071,Electronics,Accessories,Headphones,Sony,6,499,20,402.04,2395.2,-17.04,UPI,Completed,Offline,2025,December,4,Saturday
+ORD1496,2025-10-20,C137,Diya,51,Male,Regular,West,Gujarat,Ahmedabad,P1037,Furniture,Table,Study Table,Nilkamal,8,299,5,177.2,2272.4,854.8,Net Banking,Returned,Online,2025,October,4,Monday
+ORD1497,2025-06-06,C136,Vikram,29,Female,Regular,West,Maharashtra,Mumbai,P1053,Electronics,Mobile,Smartphone,Samsung,8,1499,20,1027.88,9593.6,1370.56,Debit Card,Returned,Offline,2025,June,2,Friday
+ORD1498,2025-11-07,C116,Rahul,50,Female,New,East,West Bengal,Kolkata,P1011,Clothing,Men,T-Shirt,Puma,7,4999,5,4099.55,33243.35,4546.5,Debit Card,Cancelled,Online,2025,November,4,Friday
+ORD1499,2025-12-10,C156,Arjun,59,Male,New,South,Kerala,Kochi,P1071,Furniture,Table,Study Table,Nilkamal,2,499,5,417.44,948.1,113.22,Net Banking,Cancelled,Online,2025,December,4,Wednesday
+ORD1500,2025-10-19,C166,Vikram,48,Male,Regular,North,Delhi,New Delhi,P1100,Furniture,Table,Study Table,Nilkamal,4,999,25,800.87,2997.0,-206.48,Net Banking,Returned,Online,2025,October,4,Sunday
+ORD1501,2025-10-01,C177,Sanjay,43,Male,Regular,South,Karnataka,Bengaluru,P1023,Clothing,Women,Kurti,Biba,7,299,20,192.92,1674.4,323.96,Debit Card,Completed,Online,2025,October,4,Wednesday
